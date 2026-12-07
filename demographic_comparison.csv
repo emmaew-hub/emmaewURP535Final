@@ -1,0 +1,6 @@
+variable,high_exposure_median,other_local_median,high_n,other_n,mann_whitney_p
+median_income,38042.0,38043.0,1672,4920,0.5328184325715591
+pct_black,67.9,74.0,2088,6199,2.9247694947501434e-05
+pct_white,9.9,8.7,2088,6199,0.057776287230361684
+pct_hispanic,1.8,1.8,2088,6199,0.761626668075814
+pct_no_vehicle,20.3,21.5,2079,6169,0.13637226621982218

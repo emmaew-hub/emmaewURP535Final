@@ -1,0 +1,2461 @@
+scenario,street,mode,disrupted_edges,trips_affected,trips_rerouted,trips_unreachable
+South I- 75 Service Drive|544|7810,South I- 75 Service Drive,slow,1,23,23,0
+Parent Avenue|555|7810,Parent Avenue,slow,2,7,2,0
+Grand River Avenue|538|7822,Grand River Avenue,slow,8,74,56,0
+Lyndon Street|539|7826,Lyndon Street,slow,12,38,23,0
+Chrysler Drive|553|7815,Chrysler Drive,slow,10,322,297,0
+Washington Boulevard|551|7814,Washington Boulevard,slow,12,56,53,0
+Ouellette Avenue|554|7809,Ouellette Avenue,slow,10,230,229,0
+2nd Avenue|549|7818,2nd Avenue,slow,9,75,68,0
+John C Lodge Expressway|541|7828,John C Lodge Expressway,slow,4,407,134,0
+Joy Road|542|7821,Joy Road,slow,18,257,248,0
+Rosa Parks Boulevard|543|7827,Rosa Parks Boulevard,slow,6,181,167,0
+Macomb Street|552|7815,Macomb Street,slow,2,38,38,0
+Livernois Avenue|543|7812,Livernois Avenue,slow,8,210,210,0
+Dexter Avenue|541|7824,Dexter Avenue,slow,20,191,180,0
+Oakland Avenue|546|7829,Oakland Avenue,slow,4,57,55,0
+Glendale Avenue|543|7825,Glendale Avenue,slow,4,72,71,0
+East McNichols Road|546|7830,East McNichols Road,slow,11,374,357,0
+West Davison Street|541|7825,West Davison Street,slow,6,709,698,0
+Lonyo Street|540|7811,Lonyo Street,slow,2,46,5,0
+Conant Street|551|7829,Conant Street,slow,4,89,70,0
+East McNichols Road|549|7830,East McNichols Road,slow,16,144,144,0
+Glendale Avenue|543|7826,Glendale Avenue,slow,2,103,103,0
+Huron Church Road|549|7808,Huron Church Road,slow,7,839,338,0
+West Warren Avenue|549|7819,West Warren Avenue,slow,3,74,68,0
+Beaubien Street|553|7814,Beaubien Street,slow,16,117,88,0
+Turner Avenue|540|7820,Turner Avenue,slow,7,314,176,0
+Junction Street|543|7814,Junction Street,slow,8,95,93,0
+John C Lodge Freeway|546|7822,John C Lodge Freeway,slow,1,29,23,0
+Ouellette Avenue|555|7806,Ouellette Avenue,slow,2,1,1,0
+Holden Street|546|7820,Holden Street,slow,8,77,74,0
+Trumbull Street|547|7819,Trumbull Street,slow,6,145,110,0
+McDougall Street|553|7811,McDougall Street,slow,6,87,81,0
+I- 75 Service Drive|544|7810,I- 75 Service Drive,slow,3,36,32,0
+Tecumseh Road West|553|7808,Tecumseh Road West,slow,2,92,2,0
+Cass Avenue|549|7819,Cass Avenue,slow,8,6,5,0
+Oakman Boulevard|539|7823,Oakman Boulevard,slow,9,11,4,0
+East Nevada Street|554|7831,East Nevada Street,slow,8,27,19,0
+East Grand Boulevard|549|7822,East Grand Boulevard,slow,4,67,66,0
+West Fisher Freeway|546|7811,West Fisher Freeway,slow,7,551,212,0
+Oakland Avenue|546|7828,Oakland Avenue,slow,6,103,64,0
+Sherwood Street|554|7830,Sherwood Street,slow,6,15,12,0
+I- 96 Service Drive|543|7818,I- 96 Service Drive,slow,5,487,284,0
+Livernois Avenue|541|7814,Livernois Avenue,slow,2,387,227,0
+Gratiot Avenue|552|7814,Gratiot Avenue,slow,4,19,15,0
+Calvert Street|544|7824,Calvert Street,slow,2,7,7,0
+International Crossing|549|7808,International Crossing,slow,1,240,32,0
+McGraw Street|542|7816,McGraw Street,slow,10,42,40,0
+McGraw Street|540|7816,McGraw Street,slow,4,53,53,0
+Van Dyke Street|555|7825,Van Dyke Street,slow,24,435,432,0
+Atwater Street|552|7813,Atwater Street,slow,4,10,1,0
+Mound Road|553|7831,Mound Road,slow,9,170,157,0
+John C Lodge Freeway|547|7822,John C Lodge Freeway,slow,2,119,48,0
+South West End Street|542|7808,South West End Street,slow,6,162,162,0
+Livernois Avenue|539|7827,Livernois Avenue,slow,12,544,527,0
+West Grand Boulevard|546|7813,West Grand Boulevard,slow,2,5,5,0
+Fisher Freeway Service Drive West|548|7814,Fisher Freeway Service Drive West,slow,8,478,354,0
+West Fisher Freeway|547|7814,West Fisher Freeway,slow,4,53,43,0
+East Forest|552|7819,East Forest,slow,1,27,10,0
+Tecumseh Road West|550|7807,Tecumseh Road West,slow,2,111,31,0
+East Davison Street|555|7831,East Davison Street,slow,6,58,50,0
+Huron Church Road|550|7807,Huron Church Road,slow,2,132,132,0
+East Grand Boulevard|548|7821,East Grand Boulevard,slow,5,125,107,0
+Dexter Avenue|540|7827,Dexter Avenue,slow,4,68,68,0
+Dequindre Street|550|7825,Dequindre Street,slow,2,63,63,0
+East Larned Street|555|7815,East Larned Street,slow,14,61,42,0
+Dix Avenue|538|7809,Dix Avenue,slow,19,112,88,0
+Mount Elliott Street|555|7821,Mount Elliott Street,slow,8,168,158,0
+West Grand Boulevard|543|7817,West Grand Boulevard,slow,14,360,322,0
+Michigan Avenue|548|7814,Michigan Avenue,slow,12,481,320,0
+2nd Avenue|546|7824,2nd Avenue,slow,5,46,42,0
+John Kronk Street|539|7812,John Kronk Street,slow,6,12,11,0
+John Kronk Street|542|7813,John Kronk Street,slow,8,15,11,0
+Puritan Street|542|7829,Puritan Street,slow,12,85,85,0
+Ambassador Bridge|548|7810,Ambassador Bridge,slow,2,1568,1528,0
+Hamtramck Drive|551|7824,Hamtramck Drive,slow,2,12,3,0
+Fort Street West|552|7814,Fort Street West,slow,3,4,4,0
+Jefferson Avenue West|543|7807,Jefferson Avenue West,slow,18,36,31,0
+Tecumseh Road West|550|7806,Tecumseh Road West,slow,7,134,117,0
+Edsel Ford East|556|7824,Edsel Ford East,slow,2,288,38,0
+Turner Avenue|539|7821,Turner Avenue,slow,6,209,134,0
+Charles Street|552|7829,Charles Street,slow,12,141,141,0
+Chrysler Service Drive|549|7824,Chrysler Service Drive,slow,5,551,548,0
+Park Street West|553|7811,Park Street West,slow,6,78,75,0
+Hamtramck Drive|551|7822,Hamtramck Drive,slow,4,20,11,0
+Michigan Avenue|542|7814,Michigan Avenue,slow,10,216,210,0
+West Vernor Highway|544|7811,West Vernor Highway,slow,6,23,23,0
+Linwood Avenue|544|7821,Linwood Avenue,slow,16,127,123,0
+Park Street East|553|7811,Park Street East,slow,5,212,195,0
+Oakland Avenue|549|7823,Oakland Avenue,slow,12,81,79,0
+Tireman Street|543|7819,Tireman Street,slow,7,290,289,0
+Livernois Avenue|539|7824,Livernois Avenue,slow,17,639,608,0
+Dequindre Street|547|7831,Dequindre Street,slow,8,29,27,0
+Chene Street|555|7815,Chene Street,slow,15,55,24,0
+Gratiot Avenue|552|7815,Gratiot Avenue,slow,12,153,135,0
+Russell Street|553|7817,Russell Street,slow,12,8,5,0
+John R Street|549|7820,John R Street,slow,6,173,121,0
+Clifford Street|551|7815,Clifford Street,slow,12,99,92,0
+Woodward Avenue|551|7815,Woodward Avenue,slow,12,65,60,0
+Jeffries Fwy I- 96 Service|540|7820,Jeffries Fwy I- 96 Service,slow,1,17,16,0
+Joy Road|543|7822,Joy Road,slow,4,148,148,0
+1st Street|551|7814,1st Street,slow,3,6,6,0
+M 1|544|7830,M 1,slow,2,4,3,0
+Dix Avenue|539|7810,Dix Avenue,slow,8,103,87,0
+John C. Lodge Drive|551|7813,John C. Lodge Drive,slow,1,25,25,0
+Atwater Street|553|7813,Atwater Street,slow,8,3,0,0
+Buchanan Street|545|7816,Buchanan Street,slow,10,38,31,0
+Anthony Wayne Drive / 3rd Street|548|7818,Anthony Wayne Drive / 3rd Street,slow,4,39,16,0
+14th Street|546|7818,14th Street,slow,8,116,108,0
+Griswold Street|552|7814,Griswold Street,slow,8,75,74,0
+Webb Street|545|7825,Webb Street,slow,4,108,104,0
+Oakland Avenue|549|7824,Oakland Avenue,slow,6,42,39,0
+East Ferry Avenue|552|7821,East Ferry Avenue,slow,6,20,20,0
+14th Street|543|7826,14th Street,slow,4,137,84,0
+West Fort Street|538|7807,West Fort Street,slow,2,53,7,0
+Scotten Street|544|7815,Scotten Street,slow,10,43,31,0
+West McNichols Road|540|7830,West McNichols Road,slow,14,130,123,0
+Davison Service Road|546|7828,Davison Service Road,slow,2,76,76,0
+Dexter Avenue|540|7828,Dexter Avenue,slow,4,52,50,0
+Jefferson Avenue West|544|7808,Jefferson Avenue West,slow,4,40,26,0
+5th Street|550|7813,5th Street,slow,1,13,13,0
+Chrysler Drive|550|7823,Chrysler Drive,slow,5,278,51,0
+Mount Elliott Street|553|7828,Mount Elliott Street,slow,5,108,105,0
+Riverside Drive East|551|7811,Riverside Drive East,slow,8,24,24,0
+John R Street|548|7823,John R Street,slow,7,32,28,0
+East Davison Street|552|7830,East Davison Street,slow,12,406,386,0
+McGraw Street|540|7815,McGraw Street,slow,8,42,38,0
+East Nevada Street|552|7831,East Nevada Street,slow,14,81,60,0
+14th Street|546|7817,14th Street,slow,4,69,69,0
+Michigan Avenue|540|7814,Michigan Avenue,slow,22,110,94,0
+Saint Aubin Street|554|7817,Saint Aubin Street,slow,7,104,92,0
+East Davison Service Drive|545|7827,East Davison Service Drive,slow,4,201,107,0
+Rosa Parks Boulevard|543|7825,Rosa Parks Boulevard,slow,7,61,50,0
+Martin Luther King Junior Boulevard|550|7817,Martin Luther King Junior Boulevard,slow,7,36,29,0
+Chrysler Service Drive|549|7826,Chrysler Service Drive,slow,1,339,339,0
+Chrysler Drive|550|7820,Chrysler Drive,slow,3,14,14,0
+West Grand Boulevard|545|7814,West Grand Boulevard,slow,28,114,83,0
+West Fort Street|549|7812,West Fort Street,slow,8,82,79,0
+Dix Street|541|7811,Dix Street,slow,10,196,182,0
+Fisher Freeway Service Drive|546|7814,Fisher Freeway Service Drive,slow,2,3,3,0
+Harper Avenue|553|7822,Harper Avenue,slow,7,375,309,0
+Mount Elliott Street|554|7823,Mount Elliott Street,slow,4,154,128,0
+Livernois Avenue|542|7813,Livernois Avenue,slow,12,266,265,0
+South West End Street|542|7807,South West End Street,slow,4,97,94,0
+McGraw Street|544|7817,McGraw Street,slow,2,16,14,0
+Detroit-Windsor Tunnel|552|7813,Detroit-Windsor Tunnel,slow,3,1596,302,0
+Dix Avenue|538|7810,Dix Avenue,slow,2,68,53,0
+Chrysler Drive|546|7831,Chrysler Drive,slow,4,97,95,0
+Mount Elliott Street|555|7820,Mount Elliott Street,slow,14,114,105,0
+Broadstreet Avenue|541|7822,Broadstreet Avenue,slow,2,1,1,0
+Meade Street|548|7828,Meade Street,slow,2,17,16,0
+West Congress Street|552|7814,West Congress Street,slow,1,20,10,0
+14th Street|548|7814,14th Street,slow,6,196,191,0
+2nd Avenue|550|7817,2nd Avenue,slow,2,11,11,0
+Rosa Parks Boulevard|546|7820,Rosa Parks Boulevard,slow,10,92,85,0
+Cass Avenue|551|7814,Cass Avenue,slow,12,26,18,0
+Prince Road|547|7806,Prince Road,slow,6,18,18,0
+West Forest Avenue|547|7817,West Forest Avenue,slow,3,11,11,0
+Green Street|543|7809,Green Street,slow,2,105,105,0
+Edsel Ford Freeway East|555|7824,Edsel Ford Freeway East,slow,4,35,35,0
+Mack Avenue|550|7817,Mack Avenue,slow,4,82,66,0
+Saint Antoine Street|553|7813,Saint Antoine Street,slow,2,4,4,0
+Joseph Campau Street|549|7828,Joseph Campau Street,slow,6,45,34,0
+Edsel Ford Service Drive|546|7818,Edsel Ford Service Drive,slow,3,8,5,0
+West Davison Street|542|7826,West Davison Street,slow,8,782,780,0
+Rosa Parks Boulevard|548|7815,Rosa Parks Boulevard,slow,7,21,20,0
+Joseph Campau Street|550|7827,Joseph Campau Street,slow,18,117,78,0
+West Palmer Avenue|548|7819,West Palmer Avenue,slow,11,75,46,0
+University Avenue East|554|7811,University Avenue East,slow,2,31,31,0
+Saint Aubin Street|554|7815,Saint Aubin Street,slow,22,87,38,0
+Harper Avenue|554|7822,Harper Avenue,slow,1,271,60,0
+Jeffries Freeway Service Drive|539|7821,Jeffries Freeway Service Drive,slow,11,843,783,0
+Patricia Road|549|7808,Patricia Road,slow,5,421,220,0
+East Grand Boulevard|555|7823,East Grand Boulevard,slow,8,85,85,0
+Anthony Wayne Drive / 3rd Street|548|7819,Anthony Wayne Drive / 3rd Street,slow,3,39,29,0
+Griswold Street|551|7814,Griswold Street,slow,4,55,55,0
+West Warren Avenue|538|7817,West Warren Avenue,slow,8,44,39,0
+Tireman Street|543|7818,Tireman Street,slow,2,252,252,0
+Oakland Avenue|547|7826,Oakland Avenue,slow,9,99,80,0
+Erie Street|553|7810,Erie Street,slow,4,25,25,0
+John R Street|545|7830,John R Street,slow,8,47,37,0
+Mound Road|553|7830,Mound Road,slow,10,100,84,0
+Jeffries Service Drive|542|7819,Jeffries Service Drive,slow,5,32,30,0
+Lonyo Street|538|7814,Lonyo Street,slow,8,290,248,0
+East McNichols Road|553|7830,East McNichols Road,slow,16,235,227,0
+East Jefferson Avenue|554|7815,East Jefferson Avenue,slow,4,114,114,0
+Holbrook Street|549|7824,Holbrook Street,slow,12,318,264,0
+Grand River Avenue|542|7820,Grand River Avenue,slow,10,80,74,0
+Woodmere Street|540|7810,Woodmere Street,slow,2,7,7,0
+Buffalo Street|552|7827,Buffalo Street,slow,14,124,117,0
+East Grand Boulevard|549|7821,East Grand Boulevard,slow,10,99,86,0
+Oakland Avenue|546|7831,Oakland Avenue,slow,4,24,20,0
+City Hall Square South|553|7811,City Hall Square South,slow,4,59,57,0
+Aylmer Avenue|554|7811,Aylmer Avenue,slow,6,27,27,0
+Michigan Avenue|552|7814,Michigan Avenue,slow,2,12,12,0
+West Grand Boulevard|547|7821,West Grand Boulevard,slow,10,451,369,0
+Dearborn Street|539|7807,Dearborn Street,slow,6,65,59,0
+John R Street|550|7817,John R Street,slow,2,15,15,0
+Central Street|541|7811,Central Street,slow,6,114,114,0
+Linwood Street|546|7818,Linwood Street,slow,2,80,80,0
+Riverside Drive East|550|7811,Riverside Drive East,slow,10,29,29,0
+Oakman Boulevard|541|7827,Oakman Boulevard,slow,1,11,7,0
+Brush Street|548|7823,Brush Street,slow,6,11,11,0
+John C Lodge Drive|549|7815,John C Lodge Drive,slow,5,255,163,0
+3rd Street|550|7816,3rd Street,slow,2,17,17,0
+Macomb Street|553|7815,Macomb Street,slow,2,48,42,0
+Williams Street|546|7815,Williams Street,slow,4,285,129,0
+Dexter Avenue|543|7819,Dexter Avenue,slow,14,271,268,0
+East Nevada Street|549|7831,East Nevada Street,slow,22,138,116,0
+South M 10 Service Drive|548|7817,South M 10 Service Drive,slow,1,21,21,0
+Monroe Street|553|7815,Monroe Street,slow,2,39,24,0
+Webb Street|544|7824,Webb Street,slow,6,430,319,0
+Bryden Street|539|7821,Bryden Street,slow,1,47,43,0
+McGraw Street|539|7815,McGraw Street,slow,16,76,66,0
+Puritan Street|541|7829,Puritan Street,slow,26,360,280,0
+Livernois Avenue|541|7816,Livernois Avenue,slow,10,456,453,0
+Holbrook Street|552|7826,Holbrook Street,slow,2,55,55,0
+Rivard Street|554|7814,Rivard Street,slow,6,26,21,0
+2nd Avenue|546|7825,2nd Avenue,slow,11,31,28,0
+East Lafayette Street|553|7815,East Lafayette Street,slow,14,296,242,0
+Mount Elliott Street|555|7819,Mount Elliott Street,slow,10,24,24,0
+East Jefferson Avenue|552|7813,East Jefferson Avenue,slow,7,994,966,0
+East Davison Service Drive|550|7829,East Davison Service Drive,slow,3,62,59,0
+Conant Street|550|7829,Conant Street,slow,4,258,247,0
+Puritan Street|540|7829,Puritan Street,slow,26,117,104,0
+East Nevada Street|553|7831,East Nevada Street,slow,14,72,42,0
+Bates Street|552|7813,Bates Street,slow,2,13,10,0
+Campbell Avenue|551|7807,Campbell Avenue,slow,6,59,58,0
+Chene Street|554|7818,Chene Street,slow,18,66,58,0
+Miller Road|538|7808,Miller Road,slow,5,31,24,0
+Dequindre|552|7819,Dequindre,slow,8,60,38,0
+Park Avenue|551|7815,Park Avenue,slow,12,78,75,0
+Howard Avenue|554|7810,Howard Avenue,slow,2,105,105,0
+John C. Lodge Drive|550|7813,John C. Lodge Drive,slow,2,96,80,0
+University Avenue West|548|7810,University Avenue West,slow,2,56,56,0
+West Forest Avenue|548|7817,West Forest Avenue,slow,2,119,119,0
+West McNichols Road|541|7830,West McNichols Road,slow,12,142,142,0
+Hamilton Avenue|543|7830,Hamilton Avenue,slow,14,97,74,0
+Broadway Street|552|7815,Broadway Street,slow,6,53,53,0
+West Chicago Street|542|7822,West Chicago Street,slow,7,12,10,0
+Mound Road|553|7829,Mound Road,slow,9,125,125,0
+Joseph Campau Street|549|7830,Joseph Campau Street,slow,8,39,39,0
+Puritan Street|538|7829,Puritan Street,slow,12,47,41,0
+West Edsel Ford Service Drive|547|7818,West Edsel Ford Service Drive,slow,6,115,57,0
+Merrill Plaisance Street|544|7830,Merrill Plaisance Street,slow,4,8,1,0
+Dexter Avenue|543|7821,Dexter Avenue,slow,4,233,233,0
+West I- 96 Service Drive|543|7819,West I- 96 Service Drive,slow,1,82,12,0
+West Vernor Highway|546|7812,West Vernor Highway,slow,8,51,51,0
+West Fort Street|547|7811,West Fort Street,slow,10,89,69,0
+Michigan Avenue|551|7814,Michigan Avenue,slow,12,56,52,0
+Oakman Boulevard|540|7825,Oakman Boulevard,slow,4,4,4,0
+Martin Luther King Junior Boulevard|546|7815,Martin Luther King Junior Boulevard,slow,21,406,265,0
+Van Dyke Street|555|7831,Van Dyke Street,slow,10,88,77,0
+West Warren Avenue|549|7818,West Warren Avenue,slow,18,123,97,0
+University Avenue East|554|7812,University Avenue East,slow,2,29,29,0
+Chrysler Drive|548|7828,Chrysler Drive,slow,6,30,27,0
+Riverside Drive East|548|7810,Riverside Drive East,slow,6,27,27,0
+Grand River Avenue|542|7819,Grand River Avenue,slow,14,136,129,0
+14th Street|545|7822,14th Street,slow,1,23,22,0
+Hamtramck Drive|552|7824,Hamtramck Drive,slow,4,26,26,0
+3rd Street|549|7817,3rd Street,slow,16,117,102,0
+Woodward Avenue|547|7824,Woodward Avenue,slow,18,85,70,0
+East Nevada Street|547|7831,East Nevada Street,slow,12,28,19,0
+Puritan Street|543|7829,Puritan Street,slow,16,83,75,0
+John R Street|546|7827,John R Street,slow,12,23,22,0
+Holbrook Street|547|7823,Holbrook Street,slow,2,2,2,0
+Rosa Parks Boulevard|548|7813,Rosa Parks Boulevard,slow,1,77,55,0
+East McNichols Road|550|7830,East McNichols Road,slow,12,38,36,0
+Rosa Parks Boulevard|546|7819,Rosa Parks Boulevard,slow,4,24,21,0
+Curtis Avenue|539|7831,Curtis Avenue,slow,12,39,29,0
+Caniff Street|552|7827,Caniff Street,slow,6,128,128,0
+West Warren Avenue|541|7817,West Warren Avenue,slow,12,56,48,0
+Gratiot Avenue|555|7821,Gratiot Avenue,slow,4,95,86,0
+Conant Street|549|7831,Conant Street,slow,10,109,106,0
+Rosa Parks Boulevard|543|7826,Rosa Parks Boulevard,slow,10,239,221,0
+Jefferson Avenue West|544|7807,Jefferson Avenue West,slow,4,20,2,0
+East Grand Boulevard|552|7822,East Grand Boulevard,slow,11,269,160,0
+Central Street|540|7813,Central Street,slow,12,275,269,0
+Broadstreet Avenue|540|7822,Broadstreet Avenue,slow,4,77,71,0
+Wyandotte Street West|551|7810,Wyandotte Street West,slow,12,240,231,0
+Temple Street|549|7816,Temple Street,slow,1,33,19,0
+Bagley Avenue|551|7815,Bagley Avenue,slow,2,11,11,0
+Joseph Campau Street|549|7829,Joseph Campau Street,slow,16,115,109,0
+Grand River Avenue|544|7819,Grand River Avenue,slow,4,66,53,0
+McGraw Street|538|7814,McGraw Street,slow,8,29,22,0
+John Kronk Street|540|7812,John Kronk Street,slow,2,23,23,0
+Springwells Street|541|7809,Springwells Street,slow,13,282,265,0
+East Vernor Highway|554|7817,East Vernor Highway,slow,14,279,255,0
+Brush Street|552|7816,Brush Street,slow,8,53,43,0
+Ryan Road|550|7830,Ryan Road,slow,8,246,238,0
+Calvert Street|543|7823,Calvert Street,slow,4,15,15,0
+Trumbull Street|549|7815,Trumbull Street,slow,10,124,123,0
+Industrial Street|538|7808,Industrial Street,slow,6,49,49,0
+Grand River Avenue|546|7817,Grand River Avenue,slow,14,245,234,0
+Cass Avenue|549|7818,Cass Avenue,slow,12,51,35,0
+Manchester Parkway|544|7827,Manchester Parkway,slow,3,16,14,0
+14th Street|547|7817,14th Street,slow,3,18,14,0
+Jeffries Freeway Service Drive|540|7821,Jeffries Freeway Service Drive,slow,2,300,79,0
+West Vernor Highway|543|7811,West Vernor Highway,slow,12,112,104,0
+West Chicago Boulevard|545|7823,West Chicago Boulevard,slow,2,88,81,0
+Riverside Drive West|548|7809,Riverside Drive West,slow,4,14,12,0
+Scotten Street|543|7817,Scotten Street,slow,4,37,37,0
+Ouellette Avenue|554|7807,Ouellette Avenue,slow,2,37,37,0
+3rd Street|546|7824,3rd Street,slow,7,45,40,0
+Detroit-Windsor Tunnel|553|7812,Detroit-Windsor Tunnel,slow,2,1555,1518,0
+Woodmere Street|540|7808,Woodmere Street,slow,12,17,17,0
+Rosa Parks Boulevard|547|7816,Rosa Parks Boulevard,slow,5,39,39,0
+Beaubien Street|553|7813,Beaubien Street,slow,4,13,9,0
+West Grand Boulevard|547|7820,West Grand Boulevard,slow,6,307,288,0
+Pontchartrain Boulevard|542|7832,Pontchartrain Boulevard,slow,2,2,2,0
+Woodward Avenue|551|7814,Woodward Avenue,slow,2,14,14,0
+Ouellette Avenue|553|7811,Ouellette Avenue,slow,10,93,89,0
+6th Street|550|7813,6th Street,slow,8,16,15,0
+2nd Avenue|548|7822,2nd Avenue,slow,2,33,31,0
+Fullerton Street|538|7823,Fullerton Street,slow,8,16,15,0
+John C Lodge Expressway|538|7828,John C Lodge Expressway,slow,3,8,8,0
+Trumbull Street|548|7818,Trumbull Street,slow,2,57,57,0
+East McNichols Road|545|7830,East McNichols Road,slow,10,224,218,0
+Parent Avenue|555|7811,Parent Avenue,slow,16,51,51,0
+Clark Street|545|7813,Clark Street,slow,6,55,23,0
+Giles Boulevard|555|7809,Giles Boulevard,slow,4,5,5,0
+Franklin Street|553|7814,Franklin Street,slow,4,3,3,0
+John R Street|546|7828,John R Street,slow,10,39,35,0
+Buffalo Street|552|7830,Buffalo Street,slow,4,4,4,0
+McQuade Street|542|7822,McQuade Street,slow,12,50,39,0
+East Larned Street|553|7814,East Larned Street,slow,11,178,171,0
+Dragoon Street|544|7810,Dragoon Street,slow,3,9,9,0
+Chrysler Service Drive|549|7825,Chrysler Service Drive,slow,5,452,451,0
+Scotten Street|544|7816,Scotten Street,slow,2,5,5,0
+South M 10 Service Drive|548|7818,South M 10 Service Drive,slow,1,65,60,0
+Lonyo Street|539|7812,Lonyo Street,slow,2,124,124,0
+West Vernor Highway|541|7811,West Vernor Highway,slow,10,39,25,0
+Central Street|539|7814,Central Street,slow,8,377,315,0
+Oakman Boulevard|540|7826,Oakman Boulevard,slow,2,1,1,0
+Beaubien Street|550|7820,Beaubien Street,slow,2,34,34,0
+Oakland Avenue|550|7822,Oakland Avenue,slow,2,33,33,0
+East I- 94 Service Drive|543|7817,East I- 94 Service Drive,slow,1,26,9,0
+East Davison Street|548|7828,East Davison Street,slow,1,46,42,0
+Dexter Avenue|543|7820,Dexter Avenue,slow,14,236,235,0
+3rd Street|546|7823,3rd Street,slow,5,43,34,0
+Griswold Street|552|7813,Griswold Street,slow,8,89,68,0
+Chrysler Drive|551|7820,Chrysler Drive,slow,3,200,151,0
+2nd Avenue|550|7816,2nd Avenue,slow,6,12,12,0
+Tireman Avenue|539|7818,Tireman Avenue,slow,22,122,116,0
+Rosa Parks Boulevard|542|7827,Rosa Parks Boulevard,slow,2,108,92,0
+Henry Drive|548|7814,Henry Drive,slow,1,146,63,0
+Hamilton Avenue|546|7823,Hamilton Avenue,slow,4,327,260,0
+East McNichols Road|548|7830,East McNichols Road,slow,14,192,173,0
+Fisher Freeway Service Drive West|549|7814,Fisher Freeway Service Drive West,slow,2,224,147,0
+Livernois Avenue|539|7829,Livernois Avenue,slow,9,584,567,0
+Conant Street|551|7828,Conant Street,slow,20,107,79,0
+John Kronk Street|541|7813,John Kronk Street,slow,2,27,27,0
+Van Dyke Street|555|7826,Van Dyke Street,slow,26,374,346,0
+West Fort Street|545|7810,West Fort Street,slow,12,119,108,0
+Gratiot Avenue|555|7819,Gratiot Avenue,slow,8,190,183,0
+Oakland Avenue|549|7822,Oakland Avenue,slow,12,187,164,0
+Tireman Avenue|542|7818,Tireman Avenue,slow,2,124,123,0
+Woodward Avenue|547|7823,Woodward Avenue,slow,16,119,64,0
+Edsel Ford Freeway Service Drive|546|7818,Edsel Ford Freeway Service Drive,slow,1,29,27,0
+Pontchartrain Boulevard|542|7831,Pontchartrain Boulevard,slow,6,14,11,0
+Cass Avenue|549|7820,Cass Avenue,slow,8,25,10,0
+West Fisher Freeway|548|7814,West Fisher Freeway,slow,7,434,270,0
+West Grand Boulevard|544|7815,West Grand Boulevard,slow,8,81,80,0
+West Fort Street|548|7811,West Fort Street,slow,2,40,40,0
+Caniff Street|553|7828,Caniff Street,slow,10,96,89,0
+Van Dyke Street|555|7828,Van Dyke Street,slow,20,269,251,0
+West Grand Boulevard|543|7818,West Grand Boulevard,slow,6,70,64,0
+Grand River Avenue|549|7815,Grand River Avenue,slow,12,324,281,0
+14th Street|544|7824,14th Street,slow,5,34,28,0
+John R Street|551|7817,John R Street,slow,10,11,9,0
+Brush Street|548|7822,Brush Street,slow,1,7,7,0
+Chicago Boulevard|544|7823,Chicago Boulevard,slow,13,70,42,0
+Cadillac Square|552|7814,Cadillac Square,slow,7,28,21,0
+Joy Road|540|7820,Joy Road,slow,18,576,495,0
+Brush Street|551|7817,Brush Street,slow,16,61,47,0
+I- 75 Service Drive|543|7809,I- 75 Service Drive,slow,5,176,176,0
+Carpenter Street|551|7828,Carpenter Street,slow,4,29,28,0
+Lyndon Street|538|7826,Lyndon Street,slow,8,4,1,0
+North I- 75 Service Drive|545|7810,North I- 75 Service Drive,slow,2,11,11,0
+Dix Avenue|539|7811,Dix Avenue,slow,6,140,122,0
+East Lafayette Street|553|7814,East Lafayette Street,slow,9,64,40,0
+Fisher Drive East|551|7816,Fisher Drive East,slow,6,61,56,0
+Linwood Avenue|543|7822,Linwood Avenue,slow,12,238,229,0
+Mount Elliott Street|553|7829,Mount Elliott Street,slow,6,24,24,0
+Michigan Avenue|538|7814,Michigan Avenue,slow,10,79,63,0
+McQuade Street|541|7822,McQuade Street,slow,1,4,0,0
+Oakland Avenue|548|7826,Oakland Avenue,slow,8,130,121,0
+Edsel Ford Fwy I- 94 Service|556|7824,Edsel Ford Fwy I- 94 Service,slow,1,270,39,0
+Dequindre Street|549|7826,Dequindre Street,slow,10,582,281,0
+East M 10 Service Drive|547|7821,East M 10 Service Drive,slow,3,75,70,0
+Joy Road|543|7821,Joy Road,slow,6,176,170,0
+Pelissier Street|553|7811,Pelissier Street,slow,3,1,1,0
+Brush Street|551|7816,Brush Street,slow,10,39,35,0
+East Lafayette Street|552|7814,East Lafayette Street,slow,3,24,16,0
+Woodward Avenue|551|7816,Woodward Avenue,slow,16,92,85,0
+West End Street South|542|7807,West End Street South,slow,4,39,39,0
+Campbell Avenue|551|7809,Campbell Avenue,slow,6,28,26,0
+Livernois Avenue|543|7810,Livernois Avenue,slow,2,36,29,0
+Grand River Avenue|544|7818,Grand River Avenue,slow,8,78,64,0
+College Avenue|548|7807,College Avenue,slow,4,26,26,0
+West Fort Street|540|7807,West Fort Street,slow,2,147,141,0
+Oakland Avenue|548|7825,Oakland Avenue,slow,20,228,205,0
+Lothrop Street|546|7820,Lothrop Street,slow,2,9,4,0
+Manchester Street|545|7828,Manchester Street,slow,2,27,27,0
+East M 10 Service Drive|547|7822,East M 10 Service Drive,slow,1,29,29,0
+Woodmere Street|539|7809,Woodmere Street,slow,10,9,3,0
+Chene Street|554|7817,Chene Street,slow,18,110,91,0
+Michigan Avenue|541|7814,Michigan Avenue,slow,10,73,67,0
+John R Street|547|7824,John R Street,slow,5,10,9,0
+Michigan Avenue|547|7814,Michigan Avenue,slow,16,423,387,0
+Chicago Boulevard|547|7824,Chicago Boulevard,slow,6,44,39,0
+Dix Avenue|538|7808,Dix Avenue,slow,4,14,7,0
+Woodward Avenue|546|7827,Woodward Avenue,slow,18,76,61,0
+Holbrook Street (Palestine Avenue)|550|7824,Holbrook Street (Palestine Avenue),slow,2,200,200,0
+Giles Boulevard|554|7809,Giles Boulevard,slow,10,264,258,0
+East Grand Boulevard|554|7822,East Grand Boulevard,slow,6,217,217,0
+Chrysler Drive|552|7817,Chrysler Drive,slow,4,350,91,0
+Buffalo Street|552|7828,Buffalo Street,slow,12,48,45,0
+Rosa Parks Boulevard|548|7814,Rosa Parks Boulevard,slow,17,421,368,0
+Keeler Street|539|7828,Keeler Street,slow,7,358,83,0
+Tecumseh Road West|555|7807,Tecumseh Road West,slow,3,31,22,0
+Rosa Parks Boulevard|546|7821,Rosa Parks Boulevard,slow,6,119,97,0
+Joseph Campau Avenue|549|7832,Joseph Campau Avenue,slow,6,5,4,0
+Concord Street|554|7823,Concord Street,slow,2,65,48,0
+East Jefferson Avenue|552|7814,East Jefferson Avenue,slow,2,1220,43,0
+West Fisher Freeway|547|7811,West Fisher Freeway,slow,2,68,46,0
+Conant Street|550|7831,Conant Street,slow,4,83,83,0
+Martin Luther King Junior Boulevard|545|7815,Martin Luther King Junior Boulevard,slow,18,94,71,0
+Oakland Avenue|548|7824,Oakland Avenue,slow,10,213,200,0
+West Vernor Highway|538|7809,West Vernor Highway,slow,6,58,28,0
+Nagel Avenue|549|7826,Nagel Avenue,slow,3,355,226,0
+Scotten Street|543|7816,Scotten Street,slow,10,67,64,0
+West Fisher Freeway|545|7811,West Fisher Freeway,slow,3,117,112,0
+East Jefferson Avenue|555|7815,East Jefferson Avenue,slow,8,75,75,0
+Hamilton Avenue|543|7828,Hamilton Avenue,slow,8,210,197,0
+Victoria Avenue|552|7811,Victoria Avenue,slow,2,9,9,0
+Brush Street|550|7820,Brush Street,slow,5,118,76,0
+Dearborn Street|540|7807,Dearborn Street,slow,10,49,14,0
+Joy Road|539|7819,Joy Road,slow,18,156,150,0
+Jefferson Avenue West|546|7810,Jefferson Avenue West,slow,2,115,115,0
+Martin Luther King Junior Boulevard|547|7815,Martin Luther King Junior Boulevard,slow,16,61,49,0
+McDougall Street|554|7818,McDougall Street,slow,4,8,8,0
+Jeffries Freeway|538|7823,Jeffries Freeway,slow,3,9,9,0
+Trumbull Street|547|7818,Trumbull Street,slow,10,193,192,0
+Gratiot Avenue|555|7820,Gratiot Avenue,slow,10,183,175,0
+Caniff Avenue West|548|7825,Caniff Avenue West,slow,4,18,15,0
+West Davison Street|540|7825,West Davison Street,slow,6,583,583,0
+Miller Road|537|7808,Miller Road,slow,1,5,5,0
+Buchanan Street|546|7816,Buchanan Street,slow,12,56,55,0
+Joy Road|541|7820,Joy Road,slow,2,91,91,0
+West Warren Avenue|546|7817,West Warren Avenue,slow,12,202,194,0
+Michigan Avenue|546|7814,Michigan Avenue,slow,12,408,393,0
+Joseph Campau Street|554|7818,Joseph Campau Street,slow,2,9,8,0
+West Fort Street|540|7808,West Fort Street,slow,4,226,220,0
+Van Dyke Street|556|7824,Van Dyke Street,slow,6,523,480,0
+Chene Street|552|7822,Chene Street,slow,6,172,128,0
+West Warren Avenue|548|7818,West Warren Avenue,slow,20,213,170,0
+East Forest Avenue|553|7820,East Forest Avenue,slow,6,23,23,0
+West Vernor Highway|539|7810,West Vernor Highway,slow,6,48,48,0
+Peterboro Street|550|7816,Peterboro Street,slow,4,5,5,0
+College Avenue|551|7809,College Avenue,slow,10,167,164,0
+Russell Street|551|7820,Russell Street,slow,8,75,73,0
+Joseph Campau Street|549|7831,Joseph Campau Street,slow,3,10,10,0
+Linwood Avenue|541|7826,Linwood Avenue,slow,16,121,109,0
+Vernor Highway West|547|7814,Vernor Highway West,slow,4,79,79,0
+West Warren Avenue|547|7817,West Warren Avenue,slow,4,41,40,0
+3rd Street|548|7820,3rd Street,slow,10,36,27,0
+Ryan Road|550|7832,Ryan Road,slow,10,81,72,0
+Campbell Avenue|550|7810,Campbell Avenue,slow,4,18,18,0
+John R Street|549|7821,John R Street,slow,7,53,52,0
+Nexus Only|553|7811,Nexus Only,slow,1,647,647,0
+University Avenue West|553|7811,University Avenue West,slow,4,73,72,0
+Sandwich Street|547|7808,Sandwich Street,slow,2,24,24,0
+East Lafayette Street|556|7816,East Lafayette Street,slow,1,5,1,0
+Michigan Avenue|544|7814,Michigan Avenue,slow,8,296,293,0
+Harper Avenue|554|7824,Harper Avenue,slow,4,87,82,0
+College Avenue|552|7809,College Avenue,slow,6,129,125,0
+Washington Boulevard|551|7815,Washington Boulevard,slow,2,13,13,0
+East Nevada Street|548|7831,East Nevada Street,slow,28,85,59,0
+Dequindre Street|549|7827,Dequindre Street,slow,4,28,28,0
+Goyeau Street|553|7810,Goyeau Street,slow,2,547,547,0
+Rosa Parks Boulevard|547|7817,Rosa Parks Boulevard,slow,7,23,19,0
+Mound Road|553|7832,Mound Road,slow,6,69,65,0
+Tecumseh Road West|554|7807,Tecumseh Road West,slow,16,90,63,0
+West Vernor Highway|547|7813,West Vernor Highway,slow,16,234,224,0
+Maybury Grand Street|545|7816,Maybury Grand Street,slow,3,24,24,0
+East Larned Street|552|7814,East Larned Street,slow,3,46,46,0
+Brockton Street|553|7827,Brockton Street,slow,1,13,9,0
+Sandwich Street|547|7807,Sandwich Street,slow,8,10,10,0
+Beaubien Street|552|7814,Beaubien Street,slow,5,68,48,0
+Miller Road|538|7807,Miller Road,slow,2,21,15,0
+College Avenue|550|7808,College Avenue,slow,10,141,133,0
+John C Lodge Expressway|548|7818,John C Lodge Expressway,slow,1,67,16,0
+Mack Avenue|551|7817,Mack Avenue,slow,22,219,182,0
+East Davison Street|550|7829,East Davison Street,slow,12,1802,1474,0
+Chicago Boulevard|545|7823,Chicago Boulevard,slow,15,483,296,0
+Grand River Avenue|550|7815,Grand River Avenue,slow,14,453,449,0
+City Hall Square|553|7811,City Hall Square,slow,2,85,83,0
+Woodward Avenue|550|7816,Woodward Avenue,slow,2,46,21,0
+Tecumseh Road West|552|7808,Tecumseh Road West,slow,2,88,84,0
+Michigan Avenue|539|7814,Michigan Avenue,slow,14,64,43,0
+McDougall Street|553|7820,McDougall Street,slow,2,98,98,0
+Fenkell Street|541|7827,Fenkell Street,slow,18,157,131,0
+West Fort Street|542|7808,West Fort Street,slow,4,278,139,0
+Chene Street|553|7820,Chene Street,slow,10,10,10,0
+East Davison Street|554|7831,East Davison Street,slow,4,146,146,0
+Davison Service Road|545|7827,Davison Service Road,slow,3,243,102,0
+3rd Street|545|7825,3rd Street,slow,6,2,2,0
+Woodward Avenue|544|7830,Woodward Avenue,slow,24,262,241,0
+West Fort Street|544|7809,West Fort Street,slow,4,74,70,0
+John C Lodge Freeway|547|7820,John C Lodge Freeway,slow,3,581,455,0
+Dequindre Street|548|7829,Dequindre Street,slow,4,13,13,0
+East Grand Boulevard|555|7822,East Grand Boulevard,slow,4,21,21,0
+West Chicago Street|538|7821,West Chicago Street,slow,8,65,35,0
+Calvert Street|546|7824,Calvert Street,slow,4,11,11,0
+Livernois Avenue|539|7828,Livernois Avenue,slow,14,927,864,0
+Bryden Street|539|7822,Bryden Street,slow,1,7,7,0
+Conant Street|552|7826,Conant Street,slow,16,127,100,0
+Mount Elliott Street|554|7822,Mount Elliott Street,slow,14,233,231,0
+Lincoln Street|547|7820,Lincoln Street,slow,6,19,11,0
+East Vernor Highway|555|7818,East Vernor Highway,slow,4,28,28,0
+East McNichols Road|547|7830,East McNichols Road,slow,14,535,401,0
+East Davison Service Drive|549|7829,East Davison Service Drive,slow,7,68,58,0
+2nd Avenue|547|7824,2nd Avenue,slow,3,45,43,0
+McQuade Street|542|7821,McQuade Street,slow,6,31,31,0
+Woodward Avenue|545|7829,Woodward Avenue,slow,10,167,159,0
+Charlevoix Street|555|7818,Charlevoix Street,slow,2,4,4,0
+Oakman Boulevard|539|7824,Oakman Boulevard,slow,6,25,13,0
+Chene Street|552|7821,Chene Street,slow,8,77,77,0
+East Larned Street|554|7814,East Larned Street,slow,2,129,125,0
+West Davison Service Drive|548|7828,West Davison Service Drive,slow,1,75,73,0
+Woodward Avenue|545|7827,Woodward Avenue,slow,8,347,181,0
+Trumbull Street|549|7813,Trumbull Street,slow,8,25,24,0
+Calvert Street|542|7822,Calvert Street,slow,1,5,0,0
+Linwood Street|542|7825,Linwood Street,slow,6,117,68,0
+Caniff Avenue East|548|7825,Caniff Avenue East,slow,4,25,20,0
+Victoria Avenue|553|7810,Victoria Avenue,slow,3,27,24,0
+John C Lodge Freeway|547|7821,John C Lodge Freeway,slow,10,645,382,0
+Livernois Avenue|539|7832,Livernois Avenue,slow,14,119,114,0
+McGraw Street|544|7818,McGraw Street,slow,14,94,90,0
+Junction Street|545|7810,Junction Street,slow,8,117,106,0
+2nd Avenue|549|7817,2nd Avenue,slow,8,39,39,0
+3rd Street|547|7822,3rd Street,slow,6,19,19,0
+West Fort Street|543|7809,West Fort Street,slow,16,85,81,0
+West Fisher Freeway|546|7814,West Fisher Freeway,slow,1,7,7,0
+West Warren Avenue|540|7817,West Warren Avenue,slow,10,174,170,0
+Adams Avenue East|552|7815,Adams Avenue East,slow,4,8,7,0
+22nd Street|547|7813,22nd Street,slow,1,109,109,0
+McGraw Street|545|7819,McGraw Street,slow,6,47,47,0
+Rosa Parks Boulevard|544|7824,Rosa Parks Boulevard,slow,9,180,92,0
+Davison Freeway|547|7828,Davison Freeway,slow,1,123,87,0
+Fenkell Street|538|7827,Fenkell Street,slow,10,56,44,0
+Dexter Avenue|540|7825,Dexter Avenue,slow,8,59,59,0
+Mount Elliott Street|553|7831,Mount Elliott Street,slow,6,32,32,0
+East Forest Avenue|556|7821,East Forest Avenue,slow,1,2,2,0
+Livernois Avenue|543|7811,Livernois Avenue,slow,6,151,83,0
+Selden Street|550|7817,Selden Street,slow,2,17,17,0
+Chrysler Service Drive|550|7823,Chrysler Service Drive,slow,4,222,61,0
+East Ferry Avenue|550|7820,East Ferry Avenue,slow,8,10,10,0
+Livernois Avenue|540|7816,Livernois Avenue,slow,4,347,340,0
+Dearborn Street|542|7807,Dearborn Street,slow,6,12,12,0
+West McNichols Road|542|7830,West McNichols Road,slow,8,57,57,0
+West Grand Boulevard|545|7819,West Grand Boulevard,slow,4,77,77,0
+Goyeau Street|553|7812,Goyeau Street,slow,4,35,35,0
+Van Dyke Street|555|7829,Van Dyke Street,slow,18,226,211,0
+West Grand Boulevard|546|7811,West Grand Boulevard,slow,3,16,10,0
+Broadstreet Avenue|540|7823,Broadstreet Avenue,slow,8,12,12,0
+I- 96 Service Drive|540|7820,I- 96 Service Drive,slow,3,7,7,0
+East Nevada Street|555|7831,East Nevada Street,slow,6,19,8,0
+2nd Avenue|548|7819,2nd Avenue,slow,3,53,39,0
+West Fort Street|546|7810,West Fort Street,slow,2,110,71,0
+Livernois Avenue|541|7815,Livernois Avenue,slow,18,922,840,0
+Grand River Avenue|541|7820,Grand River Avenue,slow,22,60,49,0
+Chatham Street West|552|7811,Chatham Street West,slow,3,20,18,0
+East Warren Avenue|556|7821,East Warren Avenue,slow,1,2,2,0
+East Forest Avenue|555|7821,East Forest Avenue,slow,6,27,26,0
+Martin Luther King Junior Boulevard|550|7816,Martin Luther King Junior Boulevard,slow,4,20,19,0
+2nd Avenue|548|7821,2nd Avenue,slow,8,65,64,0
+Springwells Street|541|7810,Springwells Street,slow,16,43,32,0
+Mack Avenue|554|7819,Mack Avenue,slow,12,48,46,0
+Dequindre|553|7818,Dequindre,slow,1,1,0,0
+Joseph Campau Street|554|7817,Joseph Campau Street,slow,1,12,12,0
+Gratiot Avenue|554|7817,Gratiot Avenue,slow,7,581,528,0
+Clark Street|545|7812,Clark Street,slow,6,15,14,0
+I- 75 Service Drive|542|7809,I- 75 Service Drive,slow,4,39,33,0
+Riverside Drive East|555|7812,Riverside Drive East,slow,6,8,8,0
+South M 10 Service Drive|549|7817,South M 10 Service Drive,slow,1,20,20,0
+South I- 75 Service Drive|542|7809,South I- 75 Service Drive,slow,1,152,14,0
+Dix Street|542|7811,Dix Street,slow,4,62,62,0
+East I- 94 Service Drive|543|7816,East I- 94 Service Drive,slow,2,28,27,0
+West Grand Boulevard|548|7821,West Grand Boulevard,slow,19,245,222,0
+Ryan Road|550|7831,Ryan Road,slow,6,221,220,0
+University Avenue West|548|7809,University Avenue West,slow,6,60,60,0
+Riverside Drive East|549|7811,Riverside Drive East,slow,2,18,18,0
+2nd Avenue|545|7826,2nd Avenue,slow,4,5,5,0
+East Nevada Street|550|7831,East Nevada Street,slow,18,152,130,0
+Livernois Avenue|540|7818,Livernois Avenue,slow,10,200,187,0
+Chrysler Service Drive|549|7823,Chrysler Service Drive,slow,1,13,13,0
+Antietam Avenue|553|7816,Antietam Avenue,slow,5,74,3,0
+Edsel Ford Fwy I- 94 Service|543|7816,Edsel Ford Fwy I- 94 Service,slow,1,84,84,0
+Grand River Avenue|540|7821,Grand River Avenue,slow,16,120,98,0
+Woodward Avenue|549|7819,Woodward Avenue,slow,14,83,76,0
+Mack Avenue|555|7819,Mack Avenue,slow,8,10,9,0
+Edsel Ford East|550|7820,Edsel Ford East,slow,2,84,84,0
+Junction Street|544|7811,Junction Street,slow,8,78,73,0
+Woodward Avenue|549|7821,Woodward Avenue,slow,4,31,29,0
+Churchill Street|546|7820,Churchill Street,slow,2,41,18,0
+Central Street|540|7812,Central Street,slow,2,259,259,0
+East McNichols Road|555|7830,East McNichols Road,slow,4,99,93,0
+College Avenue|550|7809,College Avenue,slow,4,99,69,0
+Cass Avenue|551|7815,Cass Avenue,slow,12,34,32,0
+West Davison Service Road|545|7827,West Davison Service Road,slow,1,38,38,0
+Russell Street|550|7822,Russell Street,slow,11,85,78,0
+Tecumseh Road West|552|7807,Tecumseh Road West,slow,6,124,122,0
+West Grand Boulevard|544|7816,West Grand Boulevard,slow,8,139,132,0
+Van Dyke Street|555|7827,Van Dyke Street,slow,14,292,275,0
+Oakman Boulevard|541|7826,Oakman Boulevard,slow,17,76,42,0
+Livernois Avenue|544|7809,Livernois Avenue,slow,2,72,54,0
+Selden Street|549|7817,Selden Street,slow,2,39,39,0
+Beaubien Street|552|7815,Beaubien Street,slow,6,90,79,0
+Fort Street West|540|7807,Fort Street West,slow,2,142,142,0
+Detroit-Windsor Tunnel|553|7811,Detroit-Windsor Tunnel,slow,2,860,219,0
+Riverside Drive East|553|7812,Riverside Drive East,slow,10,45,42,0
+Gratiot Avenue|553|7815,Gratiot Avenue,slow,2,54,39,0
+Harper Avenue|556|7824,Harper Avenue,slow,2,1,1,0
+Oakland Avenue|547|7828,Oakland Avenue,slow,10,306,215,0
+Crawford Avenue|552|7809,Crawford Avenue,slow,6,166,166,0
+Dearborn Street|541|7807,Dearborn Street,slow,16,58,34,0
+Washington Boulevard|551|7813,Washington Boulevard,slow,4,30,30,0
+Junction Street|545|7811,Junction Street,slow,6,90,73,0
+Central Street|542|7810,Central Street,slow,2,30,29,0
+Frontenac Street|555|7823,Frontenac Street,slow,10,7,7,0
+Livernois Avenue|539|7826,Livernois Avenue,slow,13,471,446,0
+Ferney Street|538|7809,Ferney Street,slow,4,80,80,0
+Hamilton Avenue|544|7826,Hamilton Avenue,slow,12,321,308,0
+John R Street|548|7822,John R Street,slow,7,38,37,0
+Temple Street|550|7816,Temple Street,slow,10,76,71,0
+East Davison Street|549|7829,East Davison Street,slow,9,137,132,0
+West Jefferson Avenue|551|7813,West Jefferson Avenue,slow,3,46,43,0
+I- 96 Service Drive|543|7819,I- 96 Service Drive,slow,8,355,157,0
+Russell Street|552|7818,Russell Street,slow,4,4,0,0
+Joseph Campau Street|551|7824,Joseph Campau Street,slow,14,68,40,0
+Caniff Street|550|7826,Caniff Street,slow,8,176,176,0
+Glendale Avenue|546|7826,Glendale Avenue,slow,4,29,25,0
+Trumbull Street|550|7813,Trumbull Street,slow,4,22,22,0
+West Six Mile Road|544|7830,West Six Mile Road,slow,2,144,84,0
+Van Dyke Street|555|7824,Van Dyke Street,slow,2,423,423,0
+Saint Antoine Street|550|7819,Saint Antoine Street,slow,2,37,18,0
+Grand River Avenue|539|7821,Grand River Avenue,slow,16,204,196,0
+Harper Avenue|554|7823,Harper Avenue,slow,14,465,264,0
+Chene Street|555|7816,Chene Street,slow,19,84,20,0
+West Grand Boulevard|545|7813,West Grand Boulevard,slow,2,5,5,0
+West Lafayette Boulevard|546|7811,West Lafayette Boulevard,slow,7,92,66,0
+West Chrysler Service Drive|550|7822,West Chrysler Service Drive,slow,1,38,0,0
+14th Street|544|7822,14th Street,slow,5,38,38,0
+Mount Elliott Street|553|7826,Mount Elliott Street,slow,14,153,143,0
+Conant Street|553|7824,Conant Street,slow,8,125,123,0
+McDougall Street|553|7821,McDougall Street,slow,12,108,108,0
+Green Street|542|7809,Green Street,slow,2,124,80,0
+West Warren Avenue|547|7818,West Warren Avenue,slow,6,38,38,0
+Chrysler Drive|549|7827,Chrysler Drive,slow,4,29,25,0
+Jeffries Service Drive|538|7823,Jeffries Service Drive,slow,2,8,8,0
+West Larned Street|552|7813,West Larned Street,slow,4,64,61,0
+Edsel Ford Fwy I- 94 Service|542|7816,Edsel Ford Fwy I- 94 Service,slow,1,87,87,0
+West Warren Avenue|545|7817,West Warren Avenue,slow,12,323,268,0
+Randolph Street|552|7815,Randolph Street,slow,4,39,26,0
+John R Street|547|7825,John R Street,slow,8,20,18,0
+Grand River Avenue|547|7816,Grand River Avenue,slow,4,94,91,0
+Pitt Street West|553|7811,Pitt Street West,slow,1,1,1,0
+3rd Street|549|7818,3rd Street,slow,6,174,142,0
+Michigan Avenue|543|7814,Michigan Avenue,slow,18,258,247,0
+Cass Avenue|550|7815,Cass Avenue,slow,6,66,58,0
+Chrysler Drive|551|7818,Chrysler Drive,slow,3,34,28,0
+Clifford Street|551|7814,Clifford Street,slow,5,108,98,0
+East Davison Service Drive|547|7828,East Davison Service Drive,slow,3,227,145,0
+Rosa Parks Boulevard|547|7818,Rosa Parks Boulevard,slow,9,61,51,0
+Tecumseh Road East|555|7807,Tecumseh Road East,slow,12,17,11,0
+East Forest Avenue|554|7820,East Forest Avenue,slow,7,40,36,0
+Rosa Parks Boulevard|544|7825,Rosa Parks Boulevard,slow,7,116,94,0
+Joseph Campau Street|551|7825,Joseph Campau Street,slow,24,77,55,0
+Harper Avenue|552|7822,Harper Avenue,slow,6,277,238,0
+Dexter Avenue|541|7825,Dexter Avenue,slow,6,158,157,0
+Broadstreet Avenue|540|7824,Broadstreet Avenue,slow,8,16,16,0
+Linwood Avenue|541|7828,Linwood Avenue,slow,10,587,506,0
+Chene Street|553|7819,Chene Street,slow,14,21,21,0
+Grand River Avenue|545|7818,Grand River Avenue,slow,20,311,297,0
+Manchester Parkway|545|7828,Manchester Parkway,slow,8,31,19,0
+Tireman Avenue|540|7818,Tireman Avenue,slow,8,97,97,0
+Linwood Street|545|7819,Linwood Street,slow,18,199,194,0
+Nagel Avenue|549|7827,Nagel Avenue,slow,2,52,52,0
+West Warren Avenue|542|7817,West Warren Avenue,slow,16,150,147,0
+East Davison Street|552|7831,East Davison Street,slow,2,343,343,0
+Keeler Street|541|7828,Keeler Street,slow,6,384,89,0
+John R Street|546|7826,John R Street,slow,6,8,8,0
+Saint Aubin Street|554|7816,Saint Aubin Street,slow,15,121,95,0
+Mount Elliott Street|553|7825,Mount Elliott Street,slow,18,189,170,0
+Mound Road|553|7828,Mound Road,slow,10,148,143,0
+Dexter Avenue|542|7823,Dexter Avenue,slow,8,148,140,0
+East Congress Street|552|7814,East Congress Street,slow,4,26,21,0
+14th Street|542|7826,14th Street,slow,3,104,95,0
+I- 75 Service Drive|543|7810,I- 75 Service Drive,slow,1,12,12,0
+East Yemans Avenue|553|7827,East Yemans Avenue,slow,1,4,4,0
+Dougall Avenue|554|7807,Dougall Avenue,slow,4,3,3,0
+Jefferson Avenue West|545|7809,Jefferson Avenue West,slow,6,94,93,0
+John R Street|549|7819,John R Street,slow,1,14,14,0
+Wyandotte Street East|555|7812,Wyandotte Street East,slow,4,11,11,0
+Livernois Avenue|539|7820,Livernois Avenue,slow,6,268,268,0
+South Junction Street|545|7809,South Junction Street,slow,8,29,29,0
+Lynch Road|553|7827,Lynch Road,slow,2,14,1,0
+Erie Street|555|7810,Erie Street,slow,14,45,45,0
+West Jefferson Service Drive|552|7813,West Jefferson Service Drive,slow,4,50,50,0
+Mount Elliott Street|553|7824,Mount Elliott Street,slow,12,276,192,0
+Sherwood Street|554|7832,Sherwood Street,slow,2,3,3,0
+Dix Avenue|540|7811,Dix Avenue,slow,4,157,87,0
+Scotten Street|545|7813,Scotten Street,slow,8,76,12,0
+East Warren Avenue|554|7821,East Warren Avenue,slow,5,34,34,0
+West Vernor Highway|541|7810,West Vernor Highway,slow,8,21,13,0
+Edsel Ford East|555|7824,Edsel Ford East,slow,4,14,14,0
+Monroe Street|552|7814,Monroe Street,slow,8,34,29,0
+East Davison Service Drive|546|7828,East Davison Service Drive,slow,2,61,58,0
+Hamilton Avenue|545|7824,Hamilton Avenue,slow,6,94,87,0
+Riverside Drive East|549|7810,Riverside Drive East,slow,10,34,34,0
+Campbell Avenue|551|7808,Campbell Avenue,slow,8,11,11,0
+Russell Street|550|7821,Russell Street,slow,2,61,39,0
+West Vernor Highway|547|7814,West Vernor Highway,slow,2,77,77,0
+West Chicago Street|539|7821,West Chicago Street,slow,19,119,113,0
+West Davison Avenue|538|7824,West Davison Avenue,slow,18,1119,188,0
+Linwood Avenue|543|7824,Linwood Avenue,slow,6,82,78,0
+McDougall Street|554|7820,McDougall Street,slow,8,117,117,0
+Fisher Drive West|551|7815,Fisher Drive West,slow,6,201,161,0
+East Lafayette Street|554|7815,East Lafayette Street,slow,17,191,180,0
+Turner Avenue|538|7821,Turner Avenue,slow,1,59,49,0
+Linwood Street|544|7821,Linwood Street,slow,8,129,122,0
+Oakman Boulevard|538|7822,Oakman Boulevard,slow,2,2,2,0
+Huron Church Road|548|7809,Huron Church Road,slow,2,125,125,0
+Harper Avenue|555|7824,Harper Avenue,slow,20,72,67,0
+West Fisher Freeway|546|7813,West Fisher Freeway,slow,1,151,147,0
+Scotten Street|545|7812,Scotten Street,slow,8,4,4,0
+Turner Street|538|7823,Turner Street,slow,4,18,14,0
+Oakland Avenue|547|7827,Oakland Avenue,slow,14,131,113,0
+Davison Service Road|546|7827,Davison Service Road,slow,1,73,73,0
+Sandwich Street|548|7808,Sandwich Street,slow,2,33,33,0
+Jeffries Service Drive|541|7820,Jeffries Service Drive,slow,7,14,14,0
+East Nevada Street|546|7831,East Nevada Street,slow,14,138,121,0
+West Vernor Highway|546|7813,West Vernor Highway,slow,4,63,63,0
+Hamilton Avenue|546|7824,Hamilton Avenue,slow,8,325,182,0
+John R Street|545|7832,John R Street,slow,10,43,25,0
+Fisher Freeway Service Drive|546|7815,Fisher Freeway Service Drive,slow,2,143,118,0
+Riverside Drive East|554|7812,Riverside Drive East,slow,8,15,15,0
+Manchester Street|546|7828,Manchester Street,slow,2,25,25,0
+East Grand Boulevard|553|7822,East Grand Boulevard,slow,15,219,187,0
+Fisher Freeway Service Drive|542|7809,Fisher Freeway Service Drive,slow,1,493,75,0
+John C Lodge Service Drive|546|7823,John C Lodge Service Drive,slow,16,700,380,0
+Buffalo Street|552|7826,Buffalo Street,slow,6,59,56,0
+McGraw Street|546|7819,McGraw Street,slow,10,7,7,0
+Pontchartrain Boulevard|543|7830,Pontchartrain Boulevard,slow,2,31,9,0
+John C Lodge Drive|548|7818,John C Lodge Drive,slow,10,753,307,0
+Chicago Boulevard|543|7822,Chicago Boulevard,slow,2,23,23,0
+Riverside Drive West|548|7810,Riverside Drive West,slow,2,1,1,0
+Turner Avenue|540|7821,Turner Avenue,slow,1,19,19,0
+2nd Avenue|548|7820,2nd Avenue,slow,14,73,64,0
+East Ferry Avenue|554|7822,East Ferry Avenue,slow,4,11,11,0
+Trumbull Street|548|7815,Trumbull Street,slow,4,97,97,0
+Livernois Avenue|539|7822,Livernois Avenue,slow,20,257,236,0
+East Warren Avenue|551|7820,East Warren Avenue,slow,3,281,206,0
+Hamilton Avenue|545|7826,Hamilton Avenue,slow,10,58,54,0
+Joy Road|541|7821,Joy Road,slow,16,121,103,0
+East Grand River Avenue|552|7815,East Grand River Avenue,slow,6,42,36,0
+Renaissance Drive West|553|7813,Renaissance Drive West,slow,3,6,1,0
+Bagley Avenue|551|7814,Bagley Avenue,slow,6,48,48,0
+Tireman Street|542|7818,Tireman Street,slow,16,252,242,0
+East Ferry Avenue|551|7820,East Ferry Avenue,slow,8,43,39,0
+East Warren Avenue|551|7819,East Warren Avenue,slow,13,499,408,0
+Chrysler Drive|549|7825,Chrysler Drive,slow,1,341,341,0
+Linwood Avenue|542|7824,Linwood Avenue,slow,16,136,117,0
+2nd Avenue|547|7822,2nd Avenue,slow,4,12,12,0
+West Fort Street|544|7810,West Fort Street,slow,2,27,27,0
+College Avenue|549|7807,College Avenue,slow,2,128,128,0
+East Congress Street|553|7814,East Congress Street,slow,5,24,17,0
+East Grand River Avenue|552|7814,East Grand River Avenue,slow,2,34,34,0
+Vernor Highway|538|7809,Vernor Highway,slow,6,33,33,0
+Chrysler Drive|551|7819,Chrysler Drive,slow,13,565,308,0
+Clark Street|546|7811,Clark Street,slow,4,428,246,0
+Grand River Avenue|543|7819,Grand River Avenue,slow,22,321,301,0
+West Fisher Freeway|545|7810,West Fisher Freeway,slow,4,107,95,0
+East McNichols Road|554|7830,East McNichols Road,slow,14,152,142,0
+Turner Avenue|538|7822,Turner Avenue,slow,6,108,96,0
+Livernois Avenue|544|7810,Livernois Avenue,slow,6,188,143,0
+West Warren Avenue|543|7817,West Warren Avenue,slow,12,139,110,0
+Dequindre Street|549|7825,Dequindre Street,slow,6,115,106,0
+Crawford Avenue|552|7810,Crawford Avenue,slow,4,171,171,0
+Martin Luther King Junior Boulevard|547|7816,Martin Luther King Junior Boulevard,slow,1,10,8,0
+Riverside Drive East|555|7813,Riverside Drive East,slow,2,2,2,0
+Edsel Ford Freeway I- 94 Service|543|7817,Edsel Ford Freeway I- 94 Service,slow,5,257,156,0
+East Forest Avenue|550|7818,East Forest Avenue,slow,1,22,22,0
+Martin Luther King Junior Boulevard|549|7816,Martin Luther King Junior Boulevard,slow,18,92,66,0
+Chicago Boulevard|543|7823,Chicago Boulevard,slow,1,8,8,0
+2nd Avenue|547|7823,2nd Avenue,slow,6,81,81,0
+Edsel Ford Freeway Service Drive|545|7818,Edsel Ford Freeway Service Drive,slow,8,601,445,0
+Chene Street|555|7817,Chene Street,slow,4,66,62,0
+Charlevoix Street|554|7818,Charlevoix Street,slow,1,5,3,0
+Steve Yzerman Drive|551|7813,Steve Yzerman Drive,slow,2,1,1,0
+Sandwich Street|548|7809,Sandwich Street,slow,6,6,3,0
+McDougall Street|554|7819,McDougall Street,slow,16,113,111,0
+John R Street|550|7819,John R Street,slow,8,44,37,0
+Springwells Street|542|7808,Springwells Street,slow,2,427,123,0
+I- 96 Service Drive|544|7818,I- 96 Service Drive,slow,7,27,27,0
+Michigan Avenue|545|7814,Michigan Avenue,slow,18,369,362,0
+East I- 94 Service Drive|555|7824,East I- 94 Service Drive,slow,1,21,15,0
+Buchanan Street|544|7815,Buchanan Street,slow,2,13,7,0
+Linwood Avenue|544|7822,Linwood Avenue,slow,6,125,123,0
+Tireman Avenue|541|7818,Tireman Avenue,slow,12,130,127,0
+Livernois Avenue|539|7825,Livernois Avenue,slow,16,534,511,0
+Woodward Avenue|548|7823,Woodward Avenue,slow,4,25,24,0
+East Jefferson Avenue|554|7814,East Jefferson Avenue,slow,4,146,146,0
+Rosa Parks Boulevard|545|7821,Rosa Parks Boulevard,slow,10,96,73,0
+East Lafayette Street|555|7816,East Lafayette Street,slow,12,90,84,0
+East Davison Service Drive|546|7827,East Davison Service Drive,slow,2,69,69,0
+3rd Street|547|7823,3rd Street,slow,2,6,5,0
+West Grand Boulevard|543|7819,West Grand Boulevard,slow,14,815,652,0
+Woodward Avenue|545|7828,Woodward Avenue,slow,20,254,218,0
+Cass Avenue|550|7816,Cass Avenue,slow,16,51,47,0
+I- 94 Service Drive|554|7822,I- 94 Service Drive,slow,2,386,41,0
+John C Lodge Drive|549|7816,John C Lodge Drive,slow,8,79,73,0
+Pitt Street East|553|7812,Pitt Street East,slow,1,2,2,0
+3rd Street|545|7826,3rd Street,slow,6,17,13,0
+Hyde Park Road|554|7816,Hyde Park Road,slow,2,12,0,0
+Cass Avenue|550|7817,Cass Avenue,slow,16,46,34,0
+Livernois Avenue|540|7817,Livernois Avenue,slow,12,188,188,0
+West Grand Boulevard|545|7820,West Grand Boulevard,slow,10,154,149,0
+West Nevada Street|544|7831,West Nevada Street,slow,4,13,13,0
+Randolph Street|552|7814,Randolph Street,slow,25,866,146,0
+I- 96 Service Drive|547|7814,I- 96 Service Drive,slow,2,24,23,0
+Ferry Street|552|7811,Ferry Street,slow,2,1,1,0
+Lonyo Street|539|7813,Lonyo Street,slow,6,119,119,0
+I- 94 Service Drive|553|7822,I- 94 Service Drive,slow,4,116,113,0
+Fort Street West|551|7813,Fort Street West,slow,10,34,34,0
+Maybury Grand Street|546|7815,Maybury Grand Street,slow,3,267,45,0
+Charles Street|553|7829,Charles Street,slow,12,89,89,0
+Dequindre Street|547|7830,Dequindre Street,slow,6,44,39,0
+Joy Road|538|7819,Joy Road,slow,16,43,27,0
+Caniff Avenue West|548|7826,Caniff Avenue West,slow,2,18,18,0
+Merrill Plaisance Street|543|7831,Merrill Plaisance Street,slow,4,5,2,0
+East Forest Avenue|552|7819,East Forest Avenue,slow,1,19,19,0
+14th Street|543|7825,14th Street,slow,8,57,44,0
+3rd Street|549|7816,3rd Street,slow,8,43,43,0
+West Grand Boulevard|546|7812,West Grand Boulevard,slow,12,15,3,0
+West Davison Avenue|539|7824,West Davison Avenue,slow,23,1242,1067,0
+Oakland Street|546|7831,Oakland Street,slow,4,8,1,0
+Brush Street|549|7821,Brush Street,slow,5,21,20,0
+Adams Avenue East|551|7815,Adams Avenue East,slow,1,52,52,0
+West Davison Service Road|544|7827,West Davison Service Road,slow,1,33,33,0
+Gratiot Avenue|554|7818,Gratiot Avenue,slow,12,461,461,0
+Hamilton Avenue|544|7827,Hamilton Avenue,slow,24,343,326,0
+Ottawa Street|555|7809,Ottawa Street,slow,2,15,15,0
+Joseph Campau Street|551|7826,Joseph Campau Street,slow,10,9,4,0
+Livernois Avenue|539|7830,Livernois Avenue,slow,11,424,407,0
+Chrysler Drive|552|7818,Chrysler Drive,slow,7,511,155,0
+East Grand Boulevard|551|7822,East Grand Boulevard,slow,11,67,52,0
+Mack Avenue|552|7818,Mack Avenue,slow,17,256,224,0
+Chrysler Service Drive|550|7822,Chrysler Service Drive,slow,2,57,57,0
+John R Street|545|7831,John R Street,slow,24,78,53,0
+Dexter Avenue|541|7823,Dexter Avenue,slow,20,211,194,0
+Dequindre|552|7820,Dequindre,slow,1,14,14,0
+Central Street|541|7810,Central Street,slow,12,52,48,0
+I- 94 Service Drive|554|7823,I- 94 Service Drive,slow,2,245,58,0
+Maybury Grand Street|546|7816,Maybury Grand Street,slow,1,8,8,0
+Buchanan Street|547|7816,Buchanan Street,slow,2,26,26,0
+West Davison Street|543|7826,West Davison Street,slow,2,828,828,0
+University Avenue West|551|7811,University Avenue West,slow,10,71,70,0
+Caniff Street|550|7827,Caniff Street,slow,4,120,114,0
+Buchanan Street|544|7816,Buchanan Street,slow,4,19,18,0
+Linwood Avenue|543|7823,Linwood Avenue,slow,20,173,163,0
+Dominion Boulevard|551|7807,Dominion Boulevard,slow,2,27,27,0
+I- 94 Service Drive|555|7823,I- 94 Service Drive,slow,1,26,19,0
+Nagel Street|549|7826,Nagel Street,slow,3,385,304,0
+Linwood Street|541|7827,Linwood Street,slow,2,54,43,0
+14th Street|545|7820,14th Street,slow,7,73,61,0
+Woodmere Street|540|7809,Woodmere Street,slow,2,4,4,0
+Keeler Street|540|7828,Keeler Street,slow,7,22,18,0
+Mount Elliott Street|553|7832,Mount Elliott Street,slow,6,10,8,0
+John R Street|547|7826,John R Street,slow,6,4,3,0
+Dragoon Street|543|7811,Dragoon Street,slow,5,84,47,0
+Lonyo Street|538|7815,Lonyo Street,slow,6,15,15,0
+Huron Church Road|550|7806,Huron Church Road,slow,2,120,3,0
+Oakland Street|546|7830,Oakland Street,slow,2,84,38,0
+Fisher Freeway|542|7809,Fisher Freeway,slow,2,514,103,0
+West Vernor Highway|540|7810,West Vernor Highway,slow,26,111,63,0
+Dexter Avenue|542|7821,Dexter Avenue,slow,12,270,269,0
+East Larned Street|554|7815,East Larned Street,slow,14,123,113,0
+Conant Street|553|7825,Conant Street,slow,2,72,27,0
+Woodmere Street|540|7807,Woodmere Street,slow,4,52,46,0
+East Grand Boulevard|556|7822,East Grand Boulevard,slow,2,10,10,0
+West McNichols Road|539|7830,West McNichols Road,slow,16,76,60,0
+Riverside Drive East|552|7812,Riverside Drive East,slow,2,25,25,0
+Hamilton Avenue|544|7828,Hamilton Avenue,slow,8,247,236,0
+Southern Street|538|7812,Southern Street,slow,2,2,2,0
+Howard Avenue|555|7810,Howard Avenue,slow,6,104,103,0
+Beaubien Street|549|7821,Beaubien Street,slow,4,63,63,0
+Bryden Street|538|7822,Bryden Street,slow,2,8,1,0
+Industrial Street|538|7809,Industrial Street,slow,2,36,36,0
+John R Street|551|7816,John R Street,slow,14,17,12,0
+West McNichols Road|544|7830,West McNichols Road,slow,10,153,152,0
+14th Street|545|7821,14th Street,slow,8,51,36,0
+Bates Street|552|7814,Bates Street,slow,7,25,25,0
+McDougall Street|555|7818,McDougall Street,slow,4,10,10,0
+Woodward Avenue|548|7821,Woodward Avenue,slow,14,88,76,0
+Van Dyke Street|555|7830,Van Dyke Street,slow,16,198,190,0
+Dominion Boulevard|552|7807,Dominion Boulevard,slow,6,24,24,0
+Junction Street|543|7813,Junction Street,slow,6,79,79,0
+Linwood Street|545|7818,Linwood Street,slow,10,256,228,0
+Caniff Avenue West|549|7826,Caniff Avenue West,slow,3,50,38,0
+East Vernor Highway|555|7817,East Vernor Highway,slow,2,33,31,0
+South I- 75 Service Drive|541|7808,South I- 75 Service Drive,slow,2,150,150,0
+Conant Street|551|7827,Conant Street,slow,16,51,45,0
+Saint Antoine Street|551|7818,Saint Antoine Street,slow,12,44,16,0
+Mack Avenue|552|7817,Mack Avenue,slow,3,279,86,0
+Linwood Street|544|7820,Linwood Street,slow,20,179,164,0
+Woodward Avenue|544|7831,Woodward Avenue,slow,12,107,78,0
+Dequindre Street|547|7829,Dequindre Street,slow,2,13,6,0
+West Fort Street|542|7809,West Fort Street,slow,6,18,17,0
+Henry Street|549|7815,Henry Street,slow,2,158,156,0
+Jefferson Avenue West|542|7807,Jefferson Avenue West,slow,8,30,19,0
+John C Lodge Drive|549|7817,John C Lodge Drive,slow,8,58,56,0
+Linwood Avenue|541|7827,Linwood Avenue,slow,2,53,53,0
+West Vernor Highway|545|7812,West Vernor Highway,slow,14,54,52,0
+Broadstreet Avenue|539|7824,Broadstreet Avenue,slow,4,20,17,0
+John R Street|550|7818,John R Street,slow,12,40,34,0
+3rd Street|547|7821,3rd Street,slow,9,42,22,0
+John C Lodge Service Drive|545|7823,John C Lodge Service Drive,slow,4,342,167,0
+West Warren Avenue|544|7817,West Warren Avenue,slow,10,98,82,0
+Crawford Avenue|552|7808,Crawford Avenue,slow,4,20,20,0
+Jefferson Avenue West|546|7809,Jefferson Avenue West,slow,8,107,107,0
+Riverside Drive East|552|7811,Riverside Drive East,slow,6,29,23,0
+Calvert Street|545|7824,Calvert Street,slow,6,21,21,0
+East Warren Avenue|555|7821,East Warren Avenue,slow,5,29,29,0
+Conant Street|549|7832,Conant Street,slow,10,51,38,0
+Temple Street|549|7815,Temple Street,slow,9,131,99,0
+Livernois Avenue|539|7818,Livernois Avenue,slow,2,207,207,0
+Aylmer Avenue|554|7812,Aylmer Avenue,slow,3,4,4,0
+John C Lodge Service Drive|546|7822,John C Lodge Service Drive,slow,6,62,54,0
+Bagley Avenue|550|7814,Bagley Avenue,slow,6,101,74,0
+Chicago Street|543|7822,Chicago Street,slow,5,24,18,0
+Ouellette Avenue|553|7812,Ouellette Avenue,slow,2,22,22,0
+Belden Street|540|7828,Belden Street,slow,4,40,40,0
+Hamilton Avenue|545|7825,Hamilton Avenue,slow,20,151,145,0
+Saint Antoine Street|551|7817,Saint Antoine Street,slow,6,35,15,0
+West Davison Street|542|7825,West Davison Street,slow,2,649,649,0
+Holbrook Street|551|7826,Holbrook Street,slow,4,111,107,0
+Ouellette Avenue|554|7808,Ouellette Avenue,slow,4,44,44,0
+Rosa Parks Boulevard|549|7813,Rosa Parks Boulevard,slow,21,185,161,0
+West Fort Street|548|7812,West Fort Street,slow,8,79,74,0
+Grand River Avenue|548|7816,Grand River Avenue,slow,20,199,161,0
+John C Lodge Drive|550|7813,John C Lodge Drive,slow,1,21,21,0
+Tecumseh Road West|553|7807,Tecumseh Road West,slow,6,78,72,0
+Anthony Wayne Drive / 3rd Street|549|7818,Anthony Wayne Drive / 3rd Street,slow,4,34,27,0
+East Davison Service Road|547|7828,East Davison Service Road,slow,2,218,33,0
+West Vernor Highway|542|7811,West Vernor Highway,slow,10,75,75,0
+Antietam Avenue|553|7815,Antietam Avenue,slow,9,28,15,0
+Huron Church Road|549|7809,Huron Church Road,slow,4,173,173,0
+Martin Luther King Junior Boulevard|548|7816,Martin Luther King Junior Boulevard,slow,24,110,96,0
+John C Lodge Drive|548|7817,John C Lodge Drive,slow,1,129,81,0
+Anthony Wayne Drive|548|7818,Anthony Wayne Drive,slow,1,4,1,0
+Clark Street|544|7813,Clark Street,slow,2,7,7,0
+Dix Street|540|7811,Dix Street,slow,6,113,107,0
+Trumbull Street|548|7816,Trumbull Street,slow,16,128,126,0
+Central Street|540|7814,Central Street,slow,2,278,278,0
+Gratiot Avenue|553|7817,Gratiot Avenue,slow,3,832,828,0
+Woodward Avenue|543|7831,Woodward Avenue,slow,3,54,27,0
+Linwood Avenue|542|7826,Linwood Avenue,slow,8,114,114,0
+West Warren Avenue|539|7817,West Warren Avenue,slow,14,173,156,0
+Sherwood Street|554|7831,Sherwood Street,slow,12,75,60,0
+Martin Luther King Junior Boulevard|545|7814,Martin Luther King Junior Boulevard,slow,1,10,7,0
+Livernois Avenue|542|7814,Livernois Avenue,slow,8,441,433,0
+West Chicago Street|543|7822,West Chicago Street,slow,5,27,27,0
+West Jefferson Avenue|550|7813,West Jefferson Avenue,slow,8,49,38,0
+Glendale Avenue|544|7826,Glendale Avenue,slow,10,479,450,0
+Michigan Avenue|550|7814,Michigan Avenue,slow,8,69,65,0
+Michigan Avenue|549|7814,Michigan Avenue,slow,14,139,138,0
+Swift Street|547|7830,Swift Street,slow,4,292,112,0
+Dequindre Street|548|7828,Dequindre Street,slow,10,62,36,0
+East Nevada Street|551|7831,East Nevada Street,slow,6,103,97,0
+14th Street|543|7824,14th Street,slow,2,16,13,0
+East McNichols Road|551|7830,East McNichols Road,slow,16,285,270,0
+Chatham Street East|554|7812,Chatham Street East,slow,4,61,61,0
+Anthony Wayne Drive|548|7819,Anthony Wayne Drive,slow,3,20,4,0
+Washington Boulevard|552|7813,Washington Boulevard,slow,4,7,7,0
+East Warren Avenue|552|7820,East Warren Avenue,slow,7,253,215,0
+Pelissier Street|553|7810,Pelissier Street,slow,2,11,11,0
+Church Street|552|7811,Church Street,slow,6,5,2,0
+Grand River Avenue|551|7814,Grand River Avenue,slow,8,165,164,0
+University Avenue West|550|7810,University Avenue West,slow,14,69,68,0
+Edsel Ford East|549|7820,Edsel Ford East,slow,2,142,142,0
+Chatham Street West|553|7811,Chatham Street West,slow,3,20,16,0
+Conant Street|550|7830,Conant Street,slow,10,113,113,0
+Ouellette Avenue|553|7810,Ouellette Avenue,slow,12,16,16,0
+McGraw Street|538|7815,McGraw Street,slow,6,40,40,0
+Russell Street|553|7816,Russell Street,slow,12,49,34,0
+Brush Street|549|7822,Brush Street,slow,7,26,26,0
+Springwells Street|542|7809,Springwells Street,slow,8,518,400,0
+14th Street|547|7816,14th Street,slow,4,32,32,0
+Oakman Boulevard|538|7823,Oakman Boulevard,slow,10,37,27,0
+Huron Church Road|549|7807,Huron Church Road,slow,2,214,214,0
+Keeler Street|538|7828,Keeler Street,slow,3,6,6,0
+Wyandotte Street West|553|7811,Wyandotte Street West,slow,10,698,685,0
+Brush Street|552|7815,Brush Street,slow,8,39,33,0
+Wyandotte Street West|553|7810,Wyandotte Street West,slow,4,353,297,0
+Ouellette Avenue|555|7807,Ouellette Avenue,slow,4,34,33,0
+Woodward Avenue|550|7817,Woodward Avenue,slow,14,104,102,0
+Mount Elliott Street|554|7821,Mount Elliott Street,slow,4,174,160,0
+Fort Street West|551|7814,Fort Street West,slow,2,6,6,0
+Beaubien Street|550|7821,Beaubien Street,slow,2,64,64,0
+Russell Street|551|7821,Russell Street,slow,8,133,117,0
+Prince Road|547|7807,Prince Road,slow,2,6,6,0
+Witherell Street|551|7815,Witherell Street,slow,5,127,110,0
+Goyeau Street|554|7810,Goyeau Street,slow,2,443,443,0
+West Jefferson Avenue|549|7812,West Jefferson Avenue,slow,2,5,5,0
+Chicago Boulevard|546|7824,Chicago Boulevard,slow,13,214,166,0
+West McNichols Road|538|7830,West McNichols Road,slow,12,11,8,0
+Carpenter Street|550|7828,Carpenter Street,slow,22,47,35,0
+Fullerton Street|539|7823,Fullerton Street,slow,14,54,44,0
+Howard Avenue|555|7809,Howard Avenue,slow,8,31,31,0
+Chrysler Drive|548|7827,Chrysler Drive,slow,2,16,16,0
+Chrysler Drive|549|7824,Chrysler Drive,slow,4,557,56,0
+Grinnell Avenue|555|7827,Grinnell Avenue,slow,2,7,7,0
+Clark Street|544|7814,Clark Street,slow,4,16,13,0
+Livernois Avenue|539|7821,Livernois Avenue,slow,17,637,630,0
+Mount Elliott Street|553|7830,Mount Elliott Street,slow,6,24,24,0
+Calvert Street|546|7825,Calvert Street,slow,2,5,5,0
+Chrysler Drive|550|7822,Chrysler Drive,slow,1,66,64,0
+Buchanan Street|547|7817,Buchanan Street,slow,4,37,37,0
+Saint Antoine Street|551|7819,Saint Antoine Street,slow,10,37,32,0
+Oakland Avenue|546|7830,Oakland Avenue,slow,6,125,119,0
+Oakwood Boulevard|538|7807,Oakwood Boulevard,slow,2,44,44,0
+Lynch Avenue|555|7827,Lynch Avenue,slow,2,11,11,0
+Park Street West|552|7811,Park Street West,slow,4,69,67,0
+Woodward Avenue|543|7832,Woodward Avenue,slow,12,55,39,0
+Chrysler Drive|546|7832,Chrysler Drive,slow,11,33,21,0
+East McNichols Road|552|7830,East McNichols Road,slow,20,253,249,0
+Mount Elliott Street|556|7819,Mount Elliott Street,slow,2,4,3,0
+University Avenue West|551|7810,University Avenue West,slow,2,55,30,0
+Gratiot Avenue|553|7816,Gratiot Avenue,slow,17,193,94,0
+Scotten Street|544|7814,Scotten Street,slow,6,16,16,0
+Dequindre Street|547|7832,Dequindre Street,slow,4,6,6,0
+Fisher Drive East|551|7815,Fisher Drive East,slow,1,35,35,0
+Swift Street|546|7830,Swift Street,slow,2,88,86,0
+I- 96 Service Drive|542|7819,I- 96 Service Drive,slow,1,40,40,0
+Grand River Avenue|547|7817,Grand River Avenue,slow,10,149,138,0
+Van Dyke Street|555|7832,Van Dyke Street,slow,14,42,20,0
+Linwood Avenue|542|7825,Linwood Avenue,slow,16,89,86,0
+Antietam Avenue|554|7816,Antietam Avenue,slow,5,38,16,0
+Caniff Street|551|7827,Caniff Street,slow,12,127,123,0
+Glengarry Avenue|554|7811,Glengarry Avenue,slow,7,133,131,0
+Calvert Street|544|7823,Calvert Street,slow,4,6,6,0
+Cass Avenue|548|7820,Cass Avenue,slow,2,2,2,0
+14th Street|547|7815,14th Street,slow,5,63,61,0
+Woodward Avenue|548|7822,Woodward Avenue,slow,20,73,60,0
+Goyeau Street|553|7811,Goyeau Street,slow,6,703,703,0
+3rd Street|548|7819,3rd Street,slow,2,3,0,0
+Livernois Avenue|539|7819,Livernois Avenue,slow,14,340,327,0
+Caniff Avenue East|549|7826,Caniff Avenue East,slow,2,25,25,0
+Gallagher Street|550|7829,Gallagher Street,slow,2,424,215,0
+Green Street|543|7808,Green Street,slow,4,109,109,0
+Conant Street|552|7825,Conant Street,slow,14,130,121,0
+Rosa Parks Boulevard|544|7823,Rosa Parks Boulevard,slow,6,38,36,0
+Victoria Avenue|553|7811,Victoria Avenue,slow,2,6,6,0
+Puritan Street|539|7829,Puritan Street,slow,18,143,126,0
+McDougall Street|553|7822,McDougall Street,slow,5,109,106,0
+West Grand Boulevard|547|7811,West Grand Boulevard,slow,6,88,69,0
+Joseph Campau Avenue|549|7831,Joseph Campau Avenue,slow,1,3,3,0
+East Warren Avenue|553|7820,East Warren Avenue,slow,5,107,107,0
+Fenkell Street|540|7827,Fenkell Street,slow,18,125,117,0
+Oakman Boulevard|544|7828,Oakman Boulevard,slow,2,30,30,0
+West Jefferson Avenue|550|7812,West Jefferson Avenue,slow,2,7,6,0
+East Ferry Avenue|553|7821,East Ferry Avenue,slow,12,22,22,0
+Scotten Street|546|7811,Scotten Street,slow,4,15,11,0
+Davison Service Road|547|7828,Davison Service Road,slow,3,268,128,0
+Davison Freeway|543|7826,Davison Freeway,slow,5,979,739,0
+Carpenter Street|549|7827,Carpenter Street,slow,9,74,49,0
+Swift Street|546|7831,Swift Street,slow,5,96,80,0
+Chene Street|553|7821,Chene Street,slow,4,12,12,0
+Williams Street|545|7816,Williams Street,slow,2,11,11,0
+Grand River Avenue|551|7815,Grand River Avenue,slow,4,241,233,0
+Calvert Street|542|7823,Calvert Street,slow,4,1,1,0
+Grand River Avenue|549|7816,Grand River Avenue,slow,8,217,190,0
+John R Street|548|7824,John R Street,slow,3,12,7,0
+Manchester Parkway|544|7828,Manchester Parkway,slow,2,8,8,0
+Clay Street|550|7823,Clay Street,slow,4,259,208,0
+3rd Street|546|7825,3rd Street,slow,3,17,17,0
+Tecumseh Road West|551|7807,Tecumseh Road West,slow,30,209,194,0
+Junction Street|544|7812,Junction Street,slow,14,61,56,0
+14th Street|542|7827,14th Street,slow,4,91,84,0
+West Fisher Freeway|544|7810,West Fisher Freeway,slow,1,30,16,0
+East Davison Street|553|7831,East Davison Street,slow,18,348,262,0
+McDougall Street|554|7811,McDougall Street,slow,2,3,3,0
+West Grand Boulevard|544|7819,West Grand Boulevard,slow,8,139,132,0
+Wyandotte Street East|555|7811,Wyandotte Street East,slow,6,79,79,0
+West Fort Street|546|7811,West Fort Street,slow,10,81,76,0
+John C Lodge Service Drive|547|7822,John C Lodge Service Drive,slow,4,90,71,0
+Chrysler Svc Dr|549|7824,Chrysler Svc Dr,slow,2,617,73,0
+University Avenue West|549|7810,University Avenue West,slow,22,94,69,0
+East Jefferson Avenue|553|7814,East Jefferson Avenue,slow,23,1026,984,0
+Trumbull Street|549|7814,Trumbull Street,slow,16,234,203,0
+Holbrook Street|548|7824,Holbrook Street,slow,4,30,29,0
+14th Street|544|7823,14th Street,slow,8,79,72,0
+Rosa Parks Boulevard|545|7823,Rosa Parks Boulevard,slow,2,28,28,0
+East Davison Street|548|7829,East Davison Street,slow,3,49,44,0
+Pontchartrain Boulevard|542|7830,Pontchartrain Boulevard,slow,2,20,20,0
+John C Lodge Expressway|540|7828,John C Lodge Expressway,slow,8,32,32,0
+Wyandotte Street West|554|7811,Wyandotte Street West,slow,6,301,301,0
+Woodward Avenue|546|7826,Woodward Avenue,slow,22,76,56,0
+West Vernor Highway|544|7812,West Vernor Highway,slow,4,30,28,0
+West Forest Avenue|549|7818,West Forest Avenue,slow,9,296,227,0
+College Avenue|549|7808,College Avenue,slow,13,392,359,0
+2nd Avenue|546|7826,2nd Avenue,slow,4,3,3,0
+Hamilton Avenue|543|7829,Hamilton Avenue,slow,26,254,222,0
+West Edsel Ford Service Drive|546|7818,West Edsel Ford Service Drive,slow,7,148,118,0
+Saint Antoine Street|553|7814,Saint Antoine Street,slow,6,26,13,0
+McGraw Street|545|7818,McGraw Street,slow,8,54,49,0
+Merrill Plaisance Street|542|7831,Merrill Plaisance Street,slow,2,1,1,0
+Caniff Avenue East|548|7826,Caniff Avenue East,slow,2,20,20,0
+Wyandotte Street East|554|7811,Wyandotte Street East,slow,4,147,147,0
+East Davison Street|551|7830,East Davison Street,slow,16,744,743,0
+East Davison Service Drive|544|7827,East Davison Service Drive,slow,1,17,17,0
+Clark Street|545|7811,Clark Street,slow,4,92,77,0
+Brush Street|550|7819,Brush Street,slow,4,24,20,0
+Chicago Boulevard|546|7823,Chicago Boulevard,slow,1,31,20,0
+Tireman Avenue|538|7818,Tireman Avenue,slow,14,43,31,0
+University Avenue West|552|7811,University Avenue West,slow,12,102,102,0
+Devereaux Avenue|542|7816,Devereaux Avenue,slow,1,96,19,0
+West Palmer Avenue|549|7819,West Palmer Avenue,slow,4,35,25,0
+Madison Street|552|7815,Madison Street,slow,18,210,203,0
+Mount Elliott Street|553|7823,Mount Elliott Street,slow,2,256,256,0
+Pallister Street|547|7821,Pallister Street,slow,4,56,41,0
+Holbrook Street|548|7823,Holbrook Street,slow,8,35,33,0
+West Fort Street|541|7808,West Fort Street,slow,10,401,381,0
+Gratiot Avenue|556|7821,Gratiot Avenue,slow,2,60,51,0
+Wyandotte Street West|550|7809,Wyandotte Street West,slow,16,262,249,0
+Holbrook Street|551|7825,Holbrook Street,slow,6,168,168,0
+Dexter Avenue|542|7822,Dexter Avenue,slow,16,198,195,0
+Rosa Parks Boulevard|548|7816,Rosa Parks Boulevard,slow,5,29,27,0
+Monroe Street|552|7815,Monroe Street,slow,1,2,2,0
+Trumbull Street|548|7817,Trumbull Street,slow,12,186,185,0
+Fenkell Street|542|7827,Fenkell Street,slow,10,51,23,0
+Joseph Campau Street|550|7826,Joseph Campau Street,slow,6,6,4,0
+Fenkell Street|539|7827,Fenkell Street,slow,14,173,145,0
+Caniff Street|549|7826,Caniff Street,slow,12,447,426,0
+Howard Avenue|554|7811,Howard Avenue,slow,6,171,165,0
+Mount Elliott Street|553|7827,Mount Elliott Street,slow,10,124,123,0
+Joseph Campau Street|550|7828,Joseph Campau Street,slow,12,66,65,0
+Woodward Avenue|552|7814,Woodward Avenue,slow,19,69,60,0
+Glengarry Avenue|554|7812,Glengarry Avenue,slow,2,11,11,0
+Buffalo Street|552|7829,Buffalo Street,slow,6,40,39,0
+Junction Street|544|7813,Junction Street,slow,4,68,56,0
+Fort Street West|539|7807,Fort Street West,slow,6,137,119,0
+West Jefferson Avenue|552|7813,West Jefferson Avenue,slow,1,378,378,0
+Huron Church Road|548|7810,Huron Church Road,slow,2,33,26,0
+McGraw Street|542|7817,McGraw Street,slow,8,29,18,0
+Russell Street|552|7817,Russell Street,slow,6,15,4,0
+East Edsel Ford Freeway|550|7820,East Edsel Ford Freeway,slow,4,43,34,0
+Wyandotte Street West|552|7810,Wyandotte Street West,slow,14,420,411,0
+West Fisher Freeway|547|7812,West Fisher Freeway,slow,8,110,96,0
+East Grand Boulevard|550|7822,East Grand Boulevard,slow,18,120,91,0
+Cass Avenue|548|7821,Cass Avenue,slow,8,2,1,0
+Holden Street|547|7820,Holden Street,slow,8,21,10,0
+Erie Street|554|7810,Erie Street,slow,14,161,161,0
+Lynch Road|554|7827,Lynch Road,slow,2,8,8,0
+Maybury Grand Street|545|7817,Maybury Grand Street,slow,7,217,137,0
+East Edsel Ford Freeway|549|7820,East Edsel Ford Freeway,slow,1,82,82,0
+Manchester Street|546|7829,Manchester Street,slow,2,24,24,0
+Rosa Parks Boulevard|545|7822,Rosa Parks Boulevard,slow,12,87,87,0
+Woodward Avenue|546|7825,Woodward Avenue,slow,8,46,39,0
+Woodward Avenue|544|7829,Woodward Avenue,slow,8,189,173,0
+Chrysler Drive|552|7815,Chrysler Drive,slow,1,1,0,0
+Woodward Avenue|550|7818,Woodward Avenue,slow,12,99,98,0
+Charles Street|551|7829,Charles Street,slow,4,142,142,0
+Jeffries|546|7815,Jeffries,slow,1,13,13,0
+Glendale Avenue|545|7826,Glendale Avenue,slow,6,41,41,0
+Brush Street|549|7820,Brush Street,slow,1,41,32,0
+Carpenter Street|549|7828,Carpenter Street,slow,6,9,6,0
+East Nevada Street|545|7831,East Nevada Street,slow,6,71,67,0
+Madison Street|551|7815,Madison Street,slow,2,80,50,0
+John C Lodge Expressway|539|7828,John C Lodge Expressway,slow,7,400,125,0
+West Grand Boulevard|546|7820,West Grand Boulevard,slow,20,338,302,0
+Central Street|542|7809,Central Street,slow,4,30,30,0
+McGraw Street|541|7816,McGraw Street,slow,6,75,71,0
+Crawford Avenue|553|7808,Crawford Avenue,slow,4,26,8,0
+West Forest Avenue|548|7818,West Forest Avenue,slow,1,210,59,0
+Rosa Parks Boulevard|549|7812,Rosa Parks Boulevard,slow,8,108,90,0
+Broadway Street|552|7814,Broadway Street,slow,2,42,36,0
+Holbrook Street|550|7825,Holbrook Street,slow,8,183,168,0
+Livernois Avenue|539|7831,Livernois Avenue,slow,12,262,255,0
+Mack Avenue|553|7818,Mack Avenue,slow,10,129,123,0
+Chrysler Drive|549|7826,Chrysler Drive,slow,1,313,313,0
+McGraw Street|543|7817,McGraw Street,slow,22,93,87,0
+Chicago Street|542|7822,Chicago Street,slow,1,4,4,0
+Wyandotte Street West|549|7809,Wyandotte Street West,slow,12,634,563,0
+Linwood Street|545|7820,Linwood Street,slow,2,159,99,0
+Fisher Drive West|550|7815,Fisher Drive West,slow,9,550,523,0
+East Davison Service Drive|548|7828,East Davison Service Drive,slow,1,15,15,0
+Woodward Avenue|547|7825,Woodward Avenue,slow,8,30,27,0
+Livernois Avenue|539|7823,Livernois Avenue,slow,13,189,176,0
+Oakman Boulevard|543|7827,Oakman Boulevard,slow,12,108,77,0
+East Davison Street|550|7830,East Davison Street,slow,4,763,755,0
+14th Street|546|7819,14th Street,slow,5,60,55,0
+I- 96 Service Drive|540|7821,I- 96 Service Drive,slow,1,5,5,0
+Robert Bradby Drive|555|7816,Robert Bradby Drive,slow,3,9,2,0
+Fort Street West|550|7813,Fort Street West,slow,12,76,70,0
+Oakman Boulevard|539|7825,Oakman Boulevard,slow,14,46,35,0
+Wyandotte Street West|548|7808,Wyandotte Street West,slow,4,173,173,0
+East Warren Avenue|550|7819,East Warren Avenue,slow,22,216,166,0
+West McNichols Road|543|7830,West McNichols Road,slow,8,42,42,0
+Adams Avenue West|551|7815,Adams Avenue West,slow,7,113,113,0
+University Avenue East|553|7811,University Avenue East,slow,8,117,115,0
+Grand River Avenue|540|7820,Grand River Avenue,slow,6,225,205,0
+Fisher Freeway Service|548|7814,Fisher Freeway Service,slow,1,27,27,0
+Chrysler Drive|546|7830,Chrysler Drive,slow,3,286,85,0
+Anthony Wayne Drive|549|7818,Anthony Wayne Drive,slow,7,40,19,0
+Antietam Avenue|554|7817,Antietam Avenue,slow,10,80,16,0
+Oakman Boulevard|542|7827,Oakman Boulevard,slow,16,134,95,0
+Woodward Avenue|549|7820,Woodward Avenue,slow,16,137,118,0
+Chene Street|554|7819,Chene Street,slow,2,13,13,0
+West Fort Street|550|7813,West Fort Street,slow,4,45,45,0
+Chrysler Drive|553|7814,Chrysler Drive,slow,10,334,215,0
+Dexter Avenue|540|7826,Dexter Avenue,slow,12,72,67,0
+Frontenac Street|555|7824,Frontenac Street,slow,6,18,12,0
+Gratiot Avenue|554|7819,Gratiot Avenue,slow,4,218,215,0
+I- 75 Service Drive|549|7815,I- 75 Service Drive,slow,1,65,65,0
+6th Street|550|7814,6th Street,slow,6,13,13,0
+Clay Street|549|7822,Clay Street,slow,4,189,184,0
+South I- 75 Service Drive|544|7810,South I- 75 Service Drive,close,1,23,23,0
+Parent Avenue|555|7810,Parent Avenue,close,2,7,7,0
+Grand River Avenue|538|7822,Grand River Avenue,close,8,74,74,6
+Lyndon Street|539|7826,Lyndon Street,close,12,38,38,0
+Chrysler Drive|553|7815,Chrysler Drive,close,10,322,322,5
+Washington Boulevard|551|7814,Washington Boulevard,close,12,56,56,7
+Ouellette Avenue|554|7809,Ouellette Avenue,close,10,230,230,0
+2nd Avenue|549|7818,2nd Avenue,close,9,75,75,0
+John C Lodge Expressway|541|7828,John C Lodge Expressway,close,4,407,407,2
+Joy Road|542|7821,Joy Road,close,18,257,257,5
+Rosa Parks Boulevard|543|7827,Rosa Parks Boulevard,close,6,181,181,0
+Macomb Street|552|7815,Macomb Street,close,2,38,38,0
+Livernois Avenue|543|7812,Livernois Avenue,close,8,210,210,0
+Dexter Avenue|541|7824,Dexter Avenue,close,20,191,191,0
+Oakland Avenue|546|7829,Oakland Avenue,close,4,57,57,0
+Glendale Avenue|543|7825,Glendale Avenue,close,4,72,72,0
+East McNichols Road|546|7830,East McNichols Road,close,11,374,374,16
+West Davison Street|541|7825,West Davison Street,close,6,709,709,0
+Lonyo Street|540|7811,Lonyo Street,close,2,46,46,0
+Conant Street|551|7829,Conant Street,close,4,89,89,0
+East McNichols Road|549|7830,East McNichols Road,close,16,144,144,0
+Glendale Avenue|543|7826,Glendale Avenue,close,2,103,103,0
+Huron Church Road|549|7808,Huron Church Road,close,7,839,839,7
+West Warren Avenue|549|7819,West Warren Avenue,close,3,74,74,5
+Beaubien Street|553|7814,Beaubien Street,close,16,117,117,21
+Turner Avenue|540|7820,Turner Avenue,close,7,314,314,9
+Junction Street|543|7814,Junction Street,close,8,95,95,0
+John C Lodge Freeway|546|7822,John C Lodge Freeway,close,1,29,29,0
+Ouellette Avenue|555|7806,Ouellette Avenue,close,2,1,1,0
+Holden Street|546|7820,Holden Street,close,8,77,77,2
+Trumbull Street|547|7819,Trumbull Street,close,6,145,145,1
+McDougall Street|553|7811,McDougall Street,close,6,87,87,6
+I- 75 Service Drive|544|7810,I- 75 Service Drive,close,3,36,36,4
+Tecumseh Road West|553|7808,Tecumseh Road West,close,2,92,92,0
+Cass Avenue|549|7819,Cass Avenue,close,8,6,6,1
+Oakman Boulevard|539|7823,Oakman Boulevard,close,9,11,11,6
+East Nevada Street|554|7831,East Nevada Street,close,8,27,27,3
+East Grand Boulevard|549|7822,East Grand Boulevard,close,4,67,67,0
+West Fisher Freeway|546|7811,West Fisher Freeway,close,7,551,551,9
+Oakland Avenue|546|7828,Oakland Avenue,close,6,103,103,0
+Sherwood Street|554|7830,Sherwood Street,close,6,15,15,8
+I- 96 Service Drive|543|7818,I- 96 Service Drive,close,5,487,487,1
+Livernois Avenue|541|7814,Livernois Avenue,close,2,387,387,0
+Gratiot Avenue|552|7814,Gratiot Avenue,close,4,19,19,4
+Calvert Street|544|7824,Calvert Street,close,2,7,7,0
+International Crossing|549|7808,International Crossing,close,1,240,240,0
+McGraw Street|542|7816,McGraw Street,close,10,42,42,1
+McGraw Street|540|7816,McGraw Street,close,4,53,53,0
+Van Dyke Street|555|7825,Van Dyke Street,close,24,435,435,0
+Atwater Street|552|7813,Atwater Street,close,4,10,10,10
+Mound Road|553|7831,Mound Road,close,9,170,170,14
+John C Lodge Freeway|547|7822,John C Lodge Freeway,close,2,119,119,2
+South West End Street|542|7808,South West End Street,close,6,162,162,7
+Livernois Avenue|539|7827,Livernois Avenue,close,12,544,544,20
+West Grand Boulevard|546|7813,West Grand Boulevard,close,2,5,5,0
+Fisher Freeway Service Drive West|548|7814,Fisher Freeway Service Drive West,close,8,478,478,6
+West Fisher Freeway|547|7814,West Fisher Freeway,close,4,53,53,2
+East Forest|552|7819,East Forest,close,1,27,27,0
+Tecumseh Road West|550|7807,Tecumseh Road West,close,2,111,111,0
+East Davison Street|555|7831,East Davison Street,close,6,58,58,9
+Huron Church Road|550|7807,Huron Church Road,close,2,132,132,0
+East Grand Boulevard|548|7821,East Grand Boulevard,close,5,125,125,13
+Dexter Avenue|540|7827,Dexter Avenue,close,4,68,68,0
+Dequindre Street|550|7825,Dequindre Street,close,2,63,63,0
+East Larned Street|555|7815,East Larned Street,close,14,61,61,37
+Dix Avenue|538|7809,Dix Avenue,close,19,112,112,4
+Mount Elliott Street|555|7821,Mount Elliott Street,close,8,168,168,0
+West Grand Boulevard|543|7817,West Grand Boulevard,close,14,360,360,29
+Michigan Avenue|548|7814,Michigan Avenue,close,12,481,481,0
+2nd Avenue|546|7824,2nd Avenue,close,5,46,46,0
+John Kronk Street|539|7812,John Kronk Street,close,6,12,12,1
+John Kronk Street|542|7813,John Kronk Street,close,8,15,15,5
+Puritan Street|542|7829,Puritan Street,close,12,85,85,0
+Ambassador Bridge|548|7810,Ambassador Bridge,close,2,1568,1568,0
+Hamtramck Drive|551|7824,Hamtramck Drive,close,2,12,12,1
+Fort Street West|552|7814,Fort Street West,close,3,4,4,0
+Jefferson Avenue West|543|7807,Jefferson Avenue West,close,18,36,36,3
+Tecumseh Road West|550|7806,Tecumseh Road West,close,7,134,134,0
+Edsel Ford East|556|7824,Edsel Ford East,close,2,288,288,7
+Turner Avenue|539|7821,Turner Avenue,close,6,209,209,9
+Charles Street|552|7829,Charles Street,close,12,141,141,0
+Chrysler Service Drive|549|7824,Chrysler Service Drive,close,5,551,551,2
+Park Street West|553|7811,Park Street West,close,6,78,78,0
+Hamtramck Drive|551|7822,Hamtramck Drive,close,4,20,20,10
+Michigan Avenue|542|7814,Michigan Avenue,close,10,216,216,8
+West Vernor Highway|544|7811,West Vernor Highway,close,6,23,23,0
+Linwood Avenue|544|7821,Linwood Avenue,close,16,127,127,0
+Park Street East|553|7811,Park Street East,close,5,212,212,0
+Oakland Avenue|549|7823,Oakland Avenue,close,12,81,81,0
+Tireman Street|543|7819,Tireman Street,close,7,290,290,0
+Livernois Avenue|539|7824,Livernois Avenue,close,17,639,639,26
+Dequindre Street|547|7831,Dequindre Street,close,8,29,29,4
+Chene Street|555|7815,Chene Street,close,15,55,55,39
+Gratiot Avenue|552|7815,Gratiot Avenue,close,12,153,153,5
+Russell Street|553|7817,Russell Street,close,12,8,8,0
+John R Street|549|7820,John R Street,close,6,173,173,0
+Clifford Street|551|7815,Clifford Street,close,12,99,99,1
+Woodward Avenue|551|7815,Woodward Avenue,close,12,65,65,0
+Jeffries Fwy I- 96 Service|540|7820,Jeffries Fwy I- 96 Service,close,1,17,17,0
+Joy Road|543|7822,Joy Road,close,4,148,148,0
+1st Street|551|7814,1st Street,close,3,6,6,0
+M 1|544|7830,M 1,close,2,4,4,0
+Dix Avenue|539|7810,Dix Avenue,close,8,103,103,12
+John C. Lodge Drive|551|7813,John C. Lodge Drive,close,1,25,25,0
+Atwater Street|553|7813,Atwater Street,close,8,3,3,3
+Buchanan Street|545|7816,Buchanan Street,close,10,38,38,1
+Anthony Wayne Drive / 3rd Street|548|7818,Anthony Wayne Drive / 3rd Street,close,4,39,39,7
+14th Street|546|7818,14th Street,close,8,116,116,0
+Griswold Street|552|7814,Griswold Street,close,8,75,75,0
+Webb Street|545|7825,Webb Street,close,4,108,108,0
+Oakland Avenue|549|7824,Oakland Avenue,close,6,42,42,0
+East Ferry Avenue|552|7821,East Ferry Avenue,close,6,20,20,0
+14th Street|543|7826,14th Street,close,4,137,137,0
+West Fort Street|538|7807,West Fort Street,close,2,53,53,0
+Scotten Street|544|7815,Scotten Street,close,10,43,43,0
+West McNichols Road|540|7830,West McNichols Road,close,14,130,130,0
+Davison Service Road|546|7828,Davison Service Road,close,2,76,76,0
+Dexter Avenue|540|7828,Dexter Avenue,close,4,52,52,0
+Jefferson Avenue West|544|7808,Jefferson Avenue West,close,4,40,40,14
+5th Street|550|7813,5th Street,close,1,13,13,0
+Chrysler Drive|550|7823,Chrysler Drive,close,5,278,278,10
+Mount Elliott Street|553|7828,Mount Elliott Street,close,5,108,108,0
+Riverside Drive East|551|7811,Riverside Drive East,close,8,24,24,0
+John R Street|548|7823,John R Street,close,7,32,32,4
+East Davison Street|552|7830,East Davison Street,close,12,406,406,24
+McGraw Street|540|7815,McGraw Street,close,8,42,42,3
+East Nevada Street|552|7831,East Nevada Street,close,14,81,81,12
+14th Street|546|7817,14th Street,close,4,69,69,0
+Michigan Avenue|540|7814,Michigan Avenue,close,22,110,110,17
+Saint Aubin Street|554|7817,Saint Aubin Street,close,7,104,104,14
+East Davison Service Drive|545|7827,East Davison Service Drive,close,4,201,201,6
+Rosa Parks Boulevard|543|7825,Rosa Parks Boulevard,close,7,61,61,8
+Martin Luther King Junior Boulevard|550|7817,Martin Luther King Junior Boulevard,close,7,36,36,11
+Chrysler Service Drive|549|7826,Chrysler Service Drive,close,1,339,339,0
+Chrysler Drive|550|7820,Chrysler Drive,close,3,14,14,0
+West Grand Boulevard|545|7814,West Grand Boulevard,close,28,114,114,54
+West Fort Street|549|7812,West Fort Street,close,8,82,82,0
+Dix Street|541|7811,Dix Street,close,10,196,196,0
+Fisher Freeway Service Drive|546|7814,Fisher Freeway Service Drive,close,2,3,3,0
+Harper Avenue|553|7822,Harper Avenue,close,7,375,375,23
+Mount Elliott Street|554|7823,Mount Elliott Street,close,4,154,154,0
+Livernois Avenue|542|7813,Livernois Avenue,close,12,266,266,0
+South West End Street|542|7807,South West End Street,close,4,97,97,0
+McGraw Street|544|7817,McGraw Street,close,2,16,16,0
+Detroit-Windsor Tunnel|552|7813,Detroit-Windsor Tunnel,close,3,1596,1596,38
+Dix Avenue|538|7810,Dix Avenue,close,2,68,68,0
+Chrysler Drive|546|7831,Chrysler Drive,close,4,97,97,4
+Mount Elliott Street|555|7820,Mount Elliott Street,close,14,114,114,2
+Broadstreet Avenue|541|7822,Broadstreet Avenue,close,2,1,1,0
+Meade Street|548|7828,Meade Street,close,2,17,17,0
+West Congress Street|552|7814,West Congress Street,close,1,20,20,0
+14th Street|548|7814,14th Street,close,6,196,196,4
+2nd Avenue|550|7817,2nd Avenue,close,2,11,11,0
+Rosa Parks Boulevard|546|7820,Rosa Parks Boulevard,close,10,92,92,2
+Cass Avenue|551|7814,Cass Avenue,close,12,26,26,3
+Prince Road|547|7806,Prince Road,close,6,18,18,0
+West Forest Avenue|547|7817,West Forest Avenue,close,3,11,11,0
+Green Street|543|7809,Green Street,close,2,105,105,0
+Edsel Ford Freeway East|555|7824,Edsel Ford Freeway East,close,4,35,35,0
+Mack Avenue|550|7817,Mack Avenue,close,4,82,82,16
+Saint Antoine Street|553|7813,Saint Antoine Street,close,2,4,4,0
+Joseph Campau Street|549|7828,Joseph Campau Street,close,6,45,45,7
+Edsel Ford Service Drive|546|7818,Edsel Ford Service Drive,close,3,8,8,2
+West Davison Street|542|7826,West Davison Street,close,8,782,782,5
+Rosa Parks Boulevard|548|7815,Rosa Parks Boulevard,close,7,21,21,0
+Joseph Campau Street|550|7827,Joseph Campau Street,close,18,117,117,12
+West Palmer Avenue|548|7819,West Palmer Avenue,close,11,75,75,37
+University Avenue East|554|7811,University Avenue East,close,2,31,31,0
+Saint Aubin Street|554|7815,Saint Aubin Street,close,22,87,87,44
+Harper Avenue|554|7822,Harper Avenue,close,1,271,271,0
+Jeffries Freeway Service Drive|539|7821,Jeffries Freeway Service Drive,close,11,843,843,27
+Patricia Road|549|7808,Patricia Road,close,5,421,421,12
+East Grand Boulevard|555|7823,East Grand Boulevard,close,8,85,85,0
+Anthony Wayne Drive / 3rd Street|548|7819,Anthony Wayne Drive / 3rd Street,close,3,39,39,3
+Griswold Street|551|7814,Griswold Street,close,4,55,55,0
+West Warren Avenue|538|7817,West Warren Avenue,close,8,44,44,0
+Tireman Street|543|7818,Tireman Street,close,2,252,252,0
+Oakland Avenue|547|7826,Oakland Avenue,close,9,99,99,20
+Erie Street|553|7810,Erie Street,close,4,25,25,0
+John R Street|545|7830,John R Street,close,8,47,47,7
+Mound Road|553|7830,Mound Road,close,10,100,100,19
+Jeffries Service Drive|542|7819,Jeffries Service Drive,close,5,32,32,4
+Lonyo Street|538|7814,Lonyo Street,close,8,290,290,3
+East McNichols Road|553|7830,East McNichols Road,close,16,235,235,0
+East Jefferson Avenue|554|7815,East Jefferson Avenue,close,4,114,114,2
+Holbrook Street|549|7824,Holbrook Street,close,12,318,318,0
+Grand River Avenue|542|7820,Grand River Avenue,close,10,80,80,6
+Woodmere Street|540|7810,Woodmere Street,close,2,7,7,0
+Buffalo Street|552|7827,Buffalo Street,close,14,124,124,0
+East Grand Boulevard|549|7821,East Grand Boulevard,close,10,99,99,15
+Oakland Avenue|546|7831,Oakland Avenue,close,4,24,24,4
+City Hall Square South|553|7811,City Hall Square South,close,4,59,59,0
+Aylmer Avenue|554|7811,Aylmer Avenue,close,6,27,27,6
+Michigan Avenue|552|7814,Michigan Avenue,close,2,12,12,0
+West Grand Boulevard|547|7821,West Grand Boulevard,close,10,451,451,20
+Dearborn Street|539|7807,Dearborn Street,close,6,65,65,2
+John R Street|550|7817,John R Street,close,2,15,15,0
+Central Street|541|7811,Central Street,close,6,114,114,0
+Linwood Street|546|7818,Linwood Street,close,2,80,80,0
+Riverside Drive East|550|7811,Riverside Drive East,close,10,29,29,0
+Oakman Boulevard|541|7827,Oakman Boulevard,close,1,11,11,4
+Brush Street|548|7823,Brush Street,close,6,11,11,0
+John C Lodge Drive|549|7815,John C Lodge Drive,close,5,255,255,5
+3rd Street|550|7816,3rd Street,close,2,17,17,0
+Macomb Street|553|7815,Macomb Street,close,2,48,48,0
+Williams Street|546|7815,Williams Street,close,4,285,285,6
+Dexter Avenue|543|7819,Dexter Avenue,close,14,271,271,0
+East Nevada Street|549|7831,East Nevada Street,close,22,138,138,17
+South M 10 Service Drive|548|7817,South M 10 Service Drive,close,1,21,21,0
+Monroe Street|553|7815,Monroe Street,close,2,39,39,0
+Webb Street|544|7824,Webb Street,close,6,430,430,4
+Bryden Street|539|7821,Bryden Street,close,1,47,47,0
+McGraw Street|539|7815,McGraw Street,close,16,76,76,0
+Puritan Street|541|7829,Puritan Street,close,26,360,360,7
+Livernois Avenue|541|7816,Livernois Avenue,close,10,456,456,2
+Holbrook Street|552|7826,Holbrook Street,close,2,55,55,0
+Rivard Street|554|7814,Rivard Street,close,6,26,26,0
+2nd Avenue|546|7825,2nd Avenue,close,11,31,31,3
+East Lafayette Street|553|7815,East Lafayette Street,close,14,296,296,38
+Mount Elliott Street|555|7819,Mount Elliott Street,close,10,24,24,0
+East Jefferson Avenue|552|7813,East Jefferson Avenue,close,7,994,994,17
+East Davison Service Drive|550|7829,East Davison Service Drive,close,3,62,62,0
+Conant Street|550|7829,Conant Street,close,4,258,258,0
+Puritan Street|540|7829,Puritan Street,close,26,117,117,25
+East Nevada Street|553|7831,East Nevada Street,close,14,72,72,0
+Bates Street|552|7813,Bates Street,close,2,13,13,0
+Campbell Avenue|551|7807,Campbell Avenue,close,6,59,59,1
+Chene Street|554|7818,Chene Street,close,18,66,66,6
+Miller Road|538|7808,Miller Road,close,5,31,31,11
+Dequindre|552|7819,Dequindre,close,8,60,60,7
+Park Avenue|551|7815,Park Avenue,close,12,78,78,2
+Howard Avenue|554|7810,Howard Avenue,close,2,105,105,0
+John C. Lodge Drive|550|7813,John C. Lodge Drive,close,2,96,96,0
+University Avenue West|548|7810,University Avenue West,close,2,56,56,0
+West Forest Avenue|548|7817,West Forest Avenue,close,2,119,119,0
+West McNichols Road|541|7830,West McNichols Road,close,12,142,142,0
+Hamilton Avenue|543|7830,Hamilton Avenue,close,14,97,97,5
+Broadway Street|552|7815,Broadway Street,close,6,53,53,0
+West Chicago Street|542|7822,West Chicago Street,close,7,12,12,1
+Mound Road|553|7829,Mound Road,close,9,125,125,0
+Joseph Campau Street|549|7830,Joseph Campau Street,close,8,39,39,0
+Puritan Street|538|7829,Puritan Street,close,12,47,47,0
+West Edsel Ford Service Drive|547|7818,West Edsel Ford Service Drive,close,6,115,115,2
+Merrill Plaisance Street|544|7830,Merrill Plaisance Street,close,4,8,8,4
+Dexter Avenue|543|7821,Dexter Avenue,close,4,233,233,0
+West I- 96 Service Drive|543|7819,West I- 96 Service Drive,close,1,82,82,5
+West Vernor Highway|546|7812,West Vernor Highway,close,8,51,51,0
+West Fort Street|547|7811,West Fort Street,close,10,89,89,0
+Michigan Avenue|551|7814,Michigan Avenue,close,12,56,56,2
+Oakman Boulevard|540|7825,Oakman Boulevard,close,4,4,4,0
+Martin Luther King Junior Boulevard|546|7815,Martin Luther King Junior Boulevard,close,21,406,406,58
+Van Dyke Street|555|7831,Van Dyke Street,close,10,88,88,11
+West Warren Avenue|549|7818,West Warren Avenue,close,18,123,123,34
+University Avenue East|554|7812,University Avenue East,close,2,29,29,0
+Chrysler Drive|548|7828,Chrysler Drive,close,6,30,30,2
+Riverside Drive East|548|7810,Riverside Drive East,close,6,27,27,5
+Grand River Avenue|542|7819,Grand River Avenue,close,14,136,136,22
+14th Street|545|7822,14th Street,close,1,23,23,0
+Hamtramck Drive|552|7824,Hamtramck Drive,close,4,26,26,0
+3rd Street|549|7817,3rd Street,close,16,117,117,0
+Woodward Avenue|547|7824,Woodward Avenue,close,18,85,85,8
+East Nevada Street|547|7831,East Nevada Street,close,12,28,28,0
+Puritan Street|543|7829,Puritan Street,close,16,83,83,1
+John R Street|546|7827,John R Street,close,12,23,23,0
+Holbrook Street|547|7823,Holbrook Street,close,2,2,2,0
+Rosa Parks Boulevard|548|7813,Rosa Parks Boulevard,close,1,77,77,0
+East McNichols Road|550|7830,East McNichols Road,close,12,38,38,0
+Rosa Parks Boulevard|546|7819,Rosa Parks Boulevard,close,4,24,24,0
+Curtis Avenue|539|7831,Curtis Avenue,close,12,39,39,0
+Caniff Street|552|7827,Caniff Street,close,6,128,128,0
+West Warren Avenue|541|7817,West Warren Avenue,close,12,56,56,4
+Gratiot Avenue|555|7821,Gratiot Avenue,close,4,95,95,0
+Conant Street|549|7831,Conant Street,close,10,109,109,1
+Rosa Parks Boulevard|543|7826,Rosa Parks Boulevard,close,10,239,239,4
+Jefferson Avenue West|544|7807,Jefferson Avenue West,close,4,20,20,4
+East Grand Boulevard|552|7822,East Grand Boulevard,close,11,269,269,28
+Central Street|540|7813,Central Street,close,12,275,275,6
+Broadstreet Avenue|540|7822,Broadstreet Avenue,close,4,77,77,0
+Wyandotte Street West|551|7810,Wyandotte Street West,close,12,240,240,0
+Temple Street|549|7816,Temple Street,close,1,33,33,0
+Bagley Avenue|551|7815,Bagley Avenue,close,2,11,11,0
+Joseph Campau Street|549|7829,Joseph Campau Street,close,16,115,115,11
+Grand River Avenue|544|7819,Grand River Avenue,close,4,66,66,7
+McGraw Street|538|7814,McGraw Street,close,8,29,29,7
+John Kronk Street|540|7812,John Kronk Street,close,2,23,23,0
+Springwells Street|541|7809,Springwells Street,close,13,282,282,5
+East Vernor Highway|554|7817,East Vernor Highway,close,14,279,279,14
+Brush Street|552|7816,Brush Street,close,8,53,53,1
+Ryan Road|550|7830,Ryan Road,close,8,246,246,7
+Calvert Street|543|7823,Calvert Street,close,4,15,15,0
+Trumbull Street|549|7815,Trumbull Street,close,10,124,124,0
+Industrial Street|538|7808,Industrial Street,close,6,49,49,0
+Grand River Avenue|546|7817,Grand River Avenue,close,14,245,245,2
+Cass Avenue|549|7818,Cass Avenue,close,12,51,51,0
+Manchester Parkway|544|7827,Manchester Parkway,close,3,16,16,2
+14th Street|547|7817,14th Street,close,3,18,18,0
+Jeffries Freeway Service Drive|540|7821,Jeffries Freeway Service Drive,close,2,300,300,3
+West Vernor Highway|543|7811,West Vernor Highway,close,12,112,112,0
+West Chicago Boulevard|545|7823,West Chicago Boulevard,close,2,88,88,0
+Riverside Drive West|548|7809,Riverside Drive West,close,4,14,14,0
+Scotten Street|543|7817,Scotten Street,close,4,37,37,0
+Ouellette Avenue|554|7807,Ouellette Avenue,close,2,37,37,0
+3rd Street|546|7824,3rd Street,close,7,45,45,0
+Detroit-Windsor Tunnel|553|7812,Detroit-Windsor Tunnel,close,2,1555,1555,0
+Woodmere Street|540|7808,Woodmere Street,close,12,17,17,2
+Rosa Parks Boulevard|547|7816,Rosa Parks Boulevard,close,5,39,39,0
+Beaubien Street|553|7813,Beaubien Street,close,4,13,13,0
+West Grand Boulevard|547|7820,West Grand Boulevard,close,6,307,307,19
+Pontchartrain Boulevard|542|7832,Pontchartrain Boulevard,close,2,2,2,0
+Woodward Avenue|551|7814,Woodward Avenue,close,2,14,14,0
+Ouellette Avenue|553|7811,Ouellette Avenue,close,10,93,93,0
+6th Street|550|7813,6th Street,close,8,16,16,0
+2nd Avenue|548|7822,2nd Avenue,close,2,33,33,0
+Fullerton Street|538|7823,Fullerton Street,close,8,16,16,2
+John C Lodge Expressway|538|7828,John C Lodge Expressway,close,3,8,8,0
+Trumbull Street|548|7818,Trumbull Street,close,2,57,57,0
+East McNichols Road|545|7830,East McNichols Road,close,10,224,224,1
+Parent Avenue|555|7811,Parent Avenue,close,16,51,51,16
+Clark Street|545|7813,Clark Street,close,6,55,55,0
+Giles Boulevard|555|7809,Giles Boulevard,close,4,5,5,0
+Franklin Street|553|7814,Franklin Street,close,4,3,3,0
+John R Street|546|7828,John R Street,close,10,39,39,0
+Buffalo Street|552|7830,Buffalo Street,close,4,4,4,0
+McQuade Street|542|7822,McQuade Street,close,12,50,50,0
+East Larned Street|553|7814,East Larned Street,close,11,178,178,14
+Dragoon Street|544|7810,Dragoon Street,close,3,9,9,0
+Chrysler Service Drive|549|7825,Chrysler Service Drive,close,5,452,452,10
+Scotten Street|544|7816,Scotten Street,close,2,5,5,0
+South M 10 Service Drive|548|7818,South M 10 Service Drive,close,1,65,65,0
+Lonyo Street|539|7812,Lonyo Street,close,2,124,124,0
+West Vernor Highway|541|7811,West Vernor Highway,close,10,39,39,3
+Central Street|539|7814,Central Street,close,8,377,377,3
+Oakman Boulevard|540|7826,Oakman Boulevard,close,2,1,1,0
+Beaubien Street|550|7820,Beaubien Street,close,2,34,34,0
+Oakland Avenue|550|7822,Oakland Avenue,close,2,33,33,0
+East I- 94 Service Drive|543|7817,East I- 94 Service Drive,close,1,26,26,0
+East Davison Street|548|7828,East Davison Street,close,1,46,46,0
+Dexter Avenue|543|7820,Dexter Avenue,close,14,236,236,0
+3rd Street|546|7823,3rd Street,close,5,43,43,0
+Griswold Street|552|7813,Griswold Street,close,8,89,89,0
+Chrysler Drive|551|7820,Chrysler Drive,close,3,200,200,1
+2nd Avenue|550|7816,2nd Avenue,close,6,12,12,0
+Tireman Avenue|539|7818,Tireman Avenue,close,22,122,122,1
+Rosa Parks Boulevard|542|7827,Rosa Parks Boulevard,close,2,108,108,0
+Henry Drive|548|7814,Henry Drive,close,1,146,146,0
+Hamilton Avenue|546|7823,Hamilton Avenue,close,4,327,327,3
+East McNichols Road|548|7830,East McNichols Road,close,14,192,192,7
+Fisher Freeway Service Drive West|549|7814,Fisher Freeway Service Drive West,close,2,224,224,1
+Livernois Avenue|539|7829,Livernois Avenue,close,9,584,584,22
+Conant Street|551|7828,Conant Street,close,20,107,107,8
+John Kronk Street|541|7813,John Kronk Street,close,2,27,27,0
+Van Dyke Street|555|7826,Van Dyke Street,close,26,374,374,2
+West Fort Street|545|7810,West Fort Street,close,12,119,119,0
+Gratiot Avenue|555|7819,Gratiot Avenue,close,8,190,190,3
+Oakland Avenue|549|7822,Oakland Avenue,close,12,187,187,0
+Tireman Avenue|542|7818,Tireman Avenue,close,2,124,124,0
+Woodward Avenue|547|7823,Woodward Avenue,close,16,119,119,5
+Edsel Ford Freeway Service Drive|546|7818,Edsel Ford Freeway Service Drive,close,1,29,29,0
+Pontchartrain Boulevard|542|7831,Pontchartrain Boulevard,close,6,14,14,0
+Cass Avenue|549|7820,Cass Avenue,close,8,25,25,0
+West Fisher Freeway|548|7814,West Fisher Freeway,close,7,434,434,2
+West Grand Boulevard|544|7815,West Grand Boulevard,close,8,81,81,11
+West Fort Street|548|7811,West Fort Street,close,2,40,40,0
+Caniff Street|553|7828,Caniff Street,close,10,96,96,6
+Van Dyke Street|555|7828,Van Dyke Street,close,20,269,269,5
+West Grand Boulevard|543|7818,West Grand Boulevard,close,6,70,70,0
+Grand River Avenue|549|7815,Grand River Avenue,close,12,324,324,3
+14th Street|544|7824,14th Street,close,5,34,34,0
+John R Street|551|7817,John R Street,close,10,11,11,0
+Brush Street|548|7822,Brush Street,close,1,7,7,0
+Chicago Boulevard|544|7823,Chicago Boulevard,close,13,70,70,32
+Cadillac Square|552|7814,Cadillac Square,close,7,28,28,10
+Joy Road|540|7820,Joy Road,close,18,576,576,2
+Brush Street|551|7817,Brush Street,close,16,61,61,0
+I- 75 Service Drive|543|7809,I- 75 Service Drive,close,5,176,176,0
+Carpenter Street|551|7828,Carpenter Street,close,4,29,29,0
+Lyndon Street|538|7826,Lyndon Street,close,8,4,4,0
+North I- 75 Service Drive|545|7810,North I- 75 Service Drive,close,2,11,11,0
+Dix Avenue|539|7811,Dix Avenue,close,6,140,140,18
+East Lafayette Street|553|7814,East Lafayette Street,close,9,64,64,28
+Fisher Drive East|551|7816,Fisher Drive East,close,6,61,61,7
+Linwood Avenue|543|7822,Linwood Avenue,close,12,238,238,0
+Mount Elliott Street|553|7829,Mount Elliott Street,close,6,24,24,0
+Michigan Avenue|538|7814,Michigan Avenue,close,10,79,79,4
+McQuade Street|541|7822,McQuade Street,close,1,4,4,4
+Oakland Avenue|548|7826,Oakland Avenue,close,8,130,130,1
+Edsel Ford Fwy I- 94 Service|556|7824,Edsel Ford Fwy I- 94 Service,close,1,270,270,3
+Dequindre Street|549|7826,Dequindre Street,close,10,582,582,7
+East M 10 Service Drive|547|7821,East M 10 Service Drive,close,3,75,75,9
+Joy Road|543|7821,Joy Road,close,6,176,176,2
+Pelissier Street|553|7811,Pelissier Street,close,3,1,1,0
+Brush Street|551|7816,Brush Street,close,10,39,39,0
+East Lafayette Street|552|7814,East Lafayette Street,close,3,24,24,0
+Woodward Avenue|551|7816,Woodward Avenue,close,16,92,92,3
+West End Street South|542|7807,West End Street South,close,4,39,39,0
+Campbell Avenue|551|7809,Campbell Avenue,close,6,28,28,0
+Livernois Avenue|543|7810,Livernois Avenue,close,2,36,36,7
+Grand River Avenue|544|7818,Grand River Avenue,close,8,78,78,9
+College Avenue|548|7807,College Avenue,close,4,26,26,0
+West Fort Street|540|7807,West Fort Street,close,2,147,147,0
+Oakland Avenue|548|7825,Oakland Avenue,close,20,228,228,9
+Lothrop Street|546|7820,Lothrop Street,close,2,9,9,0
+Manchester Street|545|7828,Manchester Street,close,2,27,27,0
+East M 10 Service Drive|547|7822,East M 10 Service Drive,close,1,29,29,0
+Woodmere Street|539|7809,Woodmere Street,close,10,9,9,6
+Chene Street|554|7817,Chene Street,close,18,110,110,24
+Michigan Avenue|541|7814,Michigan Avenue,close,10,73,73,11
+John R Street|547|7824,John R Street,close,5,10,10,0
+Michigan Avenue|547|7814,Michigan Avenue,close,16,423,423,27
+Chicago Boulevard|547|7824,Chicago Boulevard,close,6,44,44,10
+Dix Avenue|538|7808,Dix Avenue,close,4,14,14,6
+Woodward Avenue|546|7827,Woodward Avenue,close,18,76,76,13
+Holbrook Street (Palestine Avenue)|550|7824,Holbrook Street (Palestine Avenue),close,2,200,200,0
+Giles Boulevard|554|7809,Giles Boulevard,close,10,264,264,0
+East Grand Boulevard|554|7822,East Grand Boulevard,close,6,217,217,0
+Chrysler Drive|552|7817,Chrysler Drive,close,4,350,350,3
+Buffalo Street|552|7828,Buffalo Street,close,12,48,48,0
+Rosa Parks Boulevard|548|7814,Rosa Parks Boulevard,close,17,421,421,18
+Keeler Street|539|7828,Keeler Street,close,7,358,358,10
+Tecumseh Road West|555|7807,Tecumseh Road West,close,3,31,31,0
+Rosa Parks Boulevard|546|7821,Rosa Parks Boulevard,close,6,119,119,0
+Joseph Campau Avenue|549|7832,Joseph Campau Avenue,close,6,5,5,1
+Concord Street|554|7823,Concord Street,close,2,65,65,0
+East Jefferson Avenue|552|7814,East Jefferson Avenue,close,2,1220,1220,0
+West Fisher Freeway|547|7811,West Fisher Freeway,close,2,68,68,0
+Conant Street|550|7831,Conant Street,close,4,83,83,0
+Martin Luther King Junior Boulevard|545|7815,Martin Luther King Junior Boulevard,close,18,94,94,44
+Oakland Avenue|548|7824,Oakland Avenue,close,10,213,213,5
+West Vernor Highway|538|7809,West Vernor Highway,close,6,58,58,0
+Nagel Avenue|549|7826,Nagel Avenue,close,3,355,355,2
+Scotten Street|543|7816,Scotten Street,close,10,67,67,0
+West Fisher Freeway|545|7811,West Fisher Freeway,close,3,117,117,6
+East Jefferson Avenue|555|7815,East Jefferson Avenue,close,8,75,75,0
+Hamilton Avenue|543|7828,Hamilton Avenue,close,8,210,210,4
+Victoria Avenue|552|7811,Victoria Avenue,close,2,9,9,0
+Brush Street|550|7820,Brush Street,close,5,118,118,0
+Dearborn Street|540|7807,Dearborn Street,close,10,49,49,0
+Joy Road|539|7819,Joy Road,close,18,156,156,9
+Jefferson Avenue West|546|7810,Jefferson Avenue West,close,2,115,115,0
+Martin Luther King Junior Boulevard|547|7815,Martin Luther King Junior Boulevard,close,16,61,61,25
+McDougall Street|554|7818,McDougall Street,close,4,8,8,0
+Jeffries Freeway|538|7823,Jeffries Freeway,close,3,9,9,0
+Trumbull Street|547|7818,Trumbull Street,close,10,193,193,0
+Gratiot Avenue|555|7820,Gratiot Avenue,close,10,183,183,11
+Caniff Avenue West|548|7825,Caniff Avenue West,close,4,18,18,3
+West Davison Street|540|7825,West Davison Street,close,6,583,583,0
+Miller Road|537|7808,Miller Road,close,1,5,5,0
+Buchanan Street|546|7816,Buchanan Street,close,12,56,56,0
+Joy Road|541|7820,Joy Road,close,2,91,91,0
+West Warren Avenue|546|7817,West Warren Avenue,close,12,202,202,0
+Michigan Avenue|546|7814,Michigan Avenue,close,12,408,408,13
+Joseph Campau Street|554|7818,Joseph Campau Street,close,2,9,9,5
+West Fort Street|540|7808,West Fort Street,close,4,226,226,6
+Van Dyke Street|556|7824,Van Dyke Street,close,6,523,523,0
+Chene Street|552|7822,Chene Street,close,6,172,172,0
+West Warren Avenue|548|7818,West Warren Avenue,close,20,213,213,50
+East Forest Avenue|553|7820,East Forest Avenue,close,6,23,23,0
+West Vernor Highway|539|7810,West Vernor Highway,close,6,48,48,0
+Peterboro Street|550|7816,Peterboro Street,close,4,5,5,0
+College Avenue|551|7809,College Avenue,close,10,167,167,0
+Russell Street|551|7820,Russell Street,close,8,75,75,0
+Joseph Campau Street|549|7831,Joseph Campau Street,close,3,10,10,0
+Linwood Avenue|541|7826,Linwood Avenue,close,16,121,121,0
+Vernor Highway West|547|7814,Vernor Highway West,close,4,79,79,0
+West Warren Avenue|547|7817,West Warren Avenue,close,4,41,41,1
+3rd Street|548|7820,3rd Street,close,10,36,36,27
+Ryan Road|550|7832,Ryan Road,close,10,81,81,7
+Campbell Avenue|550|7810,Campbell Avenue,close,4,18,18,0
+John R Street|549|7821,John R Street,close,7,53,53,0
+Nexus Only|553|7811,Nexus Only,close,1,647,647,0
+University Avenue West|553|7811,University Avenue West,close,4,73,73,0
+Sandwich Street|547|7808,Sandwich Street,close,2,24,24,0
+East Lafayette Street|556|7816,East Lafayette Street,close,1,5,5,0
+Michigan Avenue|544|7814,Michigan Avenue,close,8,296,296,0
+Harper Avenue|554|7824,Harper Avenue,close,4,87,87,0
+College Avenue|552|7809,College Avenue,close,6,129,129,0
+Washington Boulevard|551|7815,Washington Boulevard,close,2,13,13,0
+East Nevada Street|548|7831,East Nevada Street,close,28,85,85,25
+Dequindre Street|549|7827,Dequindre Street,close,4,28,28,0
+Goyeau Street|553|7810,Goyeau Street,close,2,547,547,0
+Rosa Parks Boulevard|547|7817,Rosa Parks Boulevard,close,7,23,23,9
+Mound Road|553|7832,Mound Road,close,6,69,69,8
+Tecumseh Road West|554|7807,Tecumseh Road West,close,16,90,90,13
+West Vernor Highway|547|7813,West Vernor Highway,close,16,234,234,8
+Maybury Grand Street|545|7816,Maybury Grand Street,close,3,24,24,0
+East Larned Street|552|7814,East Larned Street,close,3,46,46,0
+Brockton Street|553|7827,Brockton Street,close,1,13,13,3
+Sandwich Street|547|7807,Sandwich Street,close,8,10,10,0
+Beaubien Street|552|7814,Beaubien Street,close,5,68,68,9
+Miller Road|538|7807,Miller Road,close,2,21,21,0
+College Avenue|550|7808,College Avenue,close,10,141,141,0
+John C Lodge Expressway|548|7818,John C Lodge Expressway,close,1,67,67,0
+Mack Avenue|551|7817,Mack Avenue,close,22,219,219,51
+East Davison Street|550|7829,East Davison Street,close,12,1802,1802,35
+Chicago Boulevard|545|7823,Chicago Boulevard,close,15,483,483,47
+Grand River Avenue|550|7815,Grand River Avenue,close,14,453,453,7
+City Hall Square|553|7811,City Hall Square,close,2,85,85,0
+Woodward Avenue|550|7816,Woodward Avenue,close,2,46,46,0
+Tecumseh Road West|552|7808,Tecumseh Road West,close,2,88,88,0
+Michigan Avenue|539|7814,Michigan Avenue,close,14,64,64,6
+McDougall Street|553|7820,McDougall Street,close,2,98,98,0
+Fenkell Street|541|7827,Fenkell Street,close,18,157,157,2
+West Fort Street|542|7808,West Fort Street,close,4,278,278,0
+Chene Street|553|7820,Chene Street,close,10,10,10,0
+East Davison Street|554|7831,East Davison Street,close,4,146,146,0
+Davison Service Road|545|7827,Davison Service Road,close,3,243,243,3
+3rd Street|545|7825,3rd Street,close,6,2,2,0
+Woodward Avenue|544|7830,Woodward Avenue,close,24,262,262,30
+West Fort Street|544|7809,West Fort Street,close,4,74,74,0
+John C Lodge Freeway|547|7820,John C Lodge Freeway,close,3,581,581,1
+Dequindre Street|548|7829,Dequindre Street,close,4,13,13,0
+East Grand Boulevard|555|7822,East Grand Boulevard,close,4,21,21,0
+West Chicago Street|538|7821,West Chicago Street,close,8,65,65,0
+Calvert Street|546|7824,Calvert Street,close,4,11,11,0
+Livernois Avenue|539|7828,Livernois Avenue,close,14,927,927,25
+Bryden Street|539|7822,Bryden Street,close,1,7,7,0
+Conant Street|552|7826,Conant Street,close,16,127,127,6
+Mount Elliott Street|554|7822,Mount Elliott Street,close,14,233,233,3
+Lincoln Street|547|7820,Lincoln Street,close,6,19,19,11
+East Vernor Highway|555|7818,East Vernor Highway,close,4,28,28,0
+East McNichols Road|547|7830,East McNichols Road,close,14,535,535,8
+East Davison Service Drive|549|7829,East Davison Service Drive,close,7,68,68,9
+2nd Avenue|547|7824,2nd Avenue,close,3,45,45,0
+McQuade Street|542|7821,McQuade Street,close,6,31,31,0
+Woodward Avenue|545|7829,Woodward Avenue,close,10,167,167,4
+Charlevoix Street|555|7818,Charlevoix Street,close,2,4,4,0
+Oakman Boulevard|539|7824,Oakman Boulevard,close,6,25,25,1
+Chene Street|552|7821,Chene Street,close,8,77,77,0
+East Larned Street|554|7814,East Larned Street,close,2,129,129,2
+West Davison Service Drive|548|7828,West Davison Service Drive,close,1,75,75,0
+Woodward Avenue|545|7827,Woodward Avenue,close,8,347,347,0
+Trumbull Street|549|7813,Trumbull Street,close,8,25,25,0
+Calvert Street|542|7822,Calvert Street,close,1,5,5,5
+Linwood Street|542|7825,Linwood Street,close,6,117,117,0
+Caniff Avenue East|548|7825,Caniff Avenue East,close,4,25,25,1
+Victoria Avenue|553|7810,Victoria Avenue,close,3,27,27,0
+John C Lodge Freeway|547|7821,John C Lodge Freeway,close,10,645,645,13
+Livernois Avenue|539|7832,Livernois Avenue,close,14,119,119,30
+McGraw Street|544|7818,McGraw Street,close,14,94,94,3
+Junction Street|545|7810,Junction Street,close,8,117,117,0
+2nd Avenue|549|7817,2nd Avenue,close,8,39,39,0
+3rd Street|547|7822,3rd Street,close,6,19,19,0
+West Fort Street|543|7809,West Fort Street,close,16,85,85,16
+West Fisher Freeway|546|7814,West Fisher Freeway,close,1,7,7,0
+West Warren Avenue|540|7817,West Warren Avenue,close,10,174,174,0
+Adams Avenue East|552|7815,Adams Avenue East,close,4,8,8,1
+22nd Street|547|7813,22nd Street,close,1,109,109,0
+McGraw Street|545|7819,McGraw Street,close,6,47,47,0
+Rosa Parks Boulevard|544|7824,Rosa Parks Boulevard,close,9,180,180,7
+Davison Freeway|547|7828,Davison Freeway,close,1,123,123,3
+Fenkell Street|538|7827,Fenkell Street,close,10,56,56,0
+Dexter Avenue|540|7825,Dexter Avenue,close,8,59,59,0
+Mount Elliott Street|553|7831,Mount Elliott Street,close,6,32,32,0
+East Forest Avenue|556|7821,East Forest Avenue,close,1,2,2,0
+Livernois Avenue|543|7811,Livernois Avenue,close,6,151,151,1
+Selden Street|550|7817,Selden Street,close,2,17,17,0
+Chrysler Service Drive|550|7823,Chrysler Service Drive,close,4,222,222,6
+East Ferry Avenue|550|7820,East Ferry Avenue,close,8,10,10,0
+Livernois Avenue|540|7816,Livernois Avenue,close,4,347,347,4
+Dearborn Street|542|7807,Dearborn Street,close,6,12,12,0
+West McNichols Road|542|7830,West McNichols Road,close,8,57,57,0
+West Grand Boulevard|545|7819,West Grand Boulevard,close,4,77,77,0
+Goyeau Street|553|7812,Goyeau Street,close,4,35,35,0
+Van Dyke Street|555|7829,Van Dyke Street,close,18,226,226,4
+West Grand Boulevard|546|7811,West Grand Boulevard,close,3,16,16,0
+Broadstreet Avenue|540|7823,Broadstreet Avenue,close,8,12,12,0
+I- 96 Service Drive|540|7820,I- 96 Service Drive,close,3,7,7,0
+East Nevada Street|555|7831,East Nevada Street,close,6,19,19,11
+2nd Avenue|548|7819,2nd Avenue,close,3,53,53,6
+West Fort Street|546|7810,West Fort Street,close,2,110,110,0
+Livernois Avenue|541|7815,Livernois Avenue,close,18,922,922,3
+Grand River Avenue|541|7820,Grand River Avenue,close,22,60,60,27
+Chatham Street West|552|7811,Chatham Street West,close,3,20,20,0
+East Warren Avenue|556|7821,East Warren Avenue,close,1,2,2,0
+East Forest Avenue|555|7821,East Forest Avenue,close,6,27,27,0
+Martin Luther King Junior Boulevard|550|7816,Martin Luther King Junior Boulevard,close,4,20,20,2
+2nd Avenue|548|7821,2nd Avenue,close,8,65,65,0
+Springwells Street|541|7810,Springwells Street,close,16,43,43,9
+Mack Avenue|554|7819,Mack Avenue,close,12,48,48,5
+Dequindre|553|7818,Dequindre,close,1,1,1,0
+Joseph Campau Street|554|7817,Joseph Campau Street,close,1,12,12,0
+Gratiot Avenue|554|7817,Gratiot Avenue,close,7,581,581,3
+Clark Street|545|7812,Clark Street,close,6,15,15,0
+I- 75 Service Drive|542|7809,I- 75 Service Drive,close,4,39,39,0
+Riverside Drive East|555|7812,Riverside Drive East,close,6,8,8,0
+South M 10 Service Drive|549|7817,South M 10 Service Drive,close,1,20,20,0
+South I- 75 Service Drive|542|7809,South I- 75 Service Drive,close,1,152,152,0
+Dix Street|542|7811,Dix Street,close,4,62,62,0
+East I- 94 Service Drive|543|7816,East I- 94 Service Drive,close,2,28,28,1
+West Grand Boulevard|548|7821,West Grand Boulevard,close,19,245,245,46
+Ryan Road|550|7831,Ryan Road,close,6,221,221,7
+University Avenue West|548|7809,University Avenue West,close,6,60,60,7
+Riverside Drive East|549|7811,Riverside Drive East,close,2,18,18,0
+2nd Avenue|545|7826,2nd Avenue,close,4,5,5,0
+East Nevada Street|550|7831,East Nevada Street,close,18,152,152,10
+Livernois Avenue|540|7818,Livernois Avenue,close,10,200,200,0
+Chrysler Service Drive|549|7823,Chrysler Service Drive,close,1,13,13,0
+Antietam Avenue|553|7816,Antietam Avenue,close,5,74,74,2
+Edsel Ford Fwy I- 94 Service|543|7816,Edsel Ford Fwy I- 94 Service,close,1,84,84,0
+Grand River Avenue|540|7821,Grand River Avenue,close,16,120,120,3
+Woodward Avenue|549|7819,Woodward Avenue,close,14,83,83,2
+Mack Avenue|555|7819,Mack Avenue,close,8,10,10,0
+Edsel Ford East|550|7820,Edsel Ford East,close,2,84,84,0
+Junction Street|544|7811,Junction Street,close,8,78,78,5
+Woodward Avenue|549|7821,Woodward Avenue,close,4,31,31,0
+Churchill Street|546|7820,Churchill Street,close,2,41,41,0
+Central Street|540|7812,Central Street,close,2,259,259,0
+East McNichols Road|555|7830,East McNichols Road,close,4,99,99,0
+College Avenue|550|7809,College Avenue,close,4,99,99,0
+Cass Avenue|551|7815,Cass Avenue,close,12,34,34,0
+West Davison Service Road|545|7827,West Davison Service Road,close,1,38,38,0
+Russell Street|550|7822,Russell Street,close,11,85,85,2
+Tecumseh Road West|552|7807,Tecumseh Road West,close,6,124,124,0
+West Grand Boulevard|544|7816,West Grand Boulevard,close,8,139,139,13
+Van Dyke Street|555|7827,Van Dyke Street,close,14,292,292,13
+Oakman Boulevard|541|7826,Oakman Boulevard,close,17,76,76,37
+Livernois Avenue|544|7809,Livernois Avenue,close,2,72,72,0
+Selden Street|549|7817,Selden Street,close,2,39,39,0
+Beaubien Street|552|7815,Beaubien Street,close,6,90,90,4
+Fort Street West|540|7807,Fort Street West,close,2,142,142,0
+Detroit-Windsor Tunnel|553|7811,Detroit-Windsor Tunnel,close,2,860,860,5
+Riverside Drive East|553|7812,Riverside Drive East,close,10,45,45,4
+Gratiot Avenue|553|7815,Gratiot Avenue,close,2,54,54,3
+Harper Avenue|556|7824,Harper Avenue,close,2,1,1,0
+Oakland Avenue|547|7828,Oakland Avenue,close,10,306,306,6
+Crawford Avenue|552|7809,Crawford Avenue,close,6,166,166,0
+Dearborn Street|541|7807,Dearborn Street,close,16,58,58,12
+Washington Boulevard|551|7813,Washington Boulevard,close,4,30,30,0
+Junction Street|545|7811,Junction Street,close,6,90,90,5
+Central Street|542|7810,Central Street,close,2,30,30,0
+Frontenac Street|555|7823,Frontenac Street,close,10,7,7,0
+Livernois Avenue|539|7826,Livernois Avenue,close,13,471,471,27
+Ferney Street|538|7809,Ferney Street,close,4,80,80,0
+Hamilton Avenue|544|7826,Hamilton Avenue,close,12,321,321,6
+John R Street|548|7822,John R Street,close,7,38,38,0
+Temple Street|550|7816,Temple Street,close,10,76,76,4
+East Davison Street|549|7829,East Davison Street,close,9,137,137,15
+West Jefferson Avenue|551|7813,West Jefferson Avenue,close,3,46,46,3
+I- 96 Service Drive|543|7819,I- 96 Service Drive,close,8,355,355,9
+Russell Street|552|7818,Russell Street,close,4,4,4,0
+Joseph Campau Street|551|7824,Joseph Campau Street,close,14,68,68,27
+Caniff Street|550|7826,Caniff Street,close,8,176,176,0
+Glendale Avenue|546|7826,Glendale Avenue,close,4,29,29,4
+Trumbull Street|550|7813,Trumbull Street,close,4,22,22,0
+West Six Mile Road|544|7830,West Six Mile Road,close,2,144,144,0
+Van Dyke Street|555|7824,Van Dyke Street,close,2,423,423,0
+Saint Antoine Street|550|7819,Saint Antoine Street,close,2,37,37,0
+Grand River Avenue|539|7821,Grand River Avenue,close,16,204,204,5
+Harper Avenue|554|7823,Harper Avenue,close,14,465,465,30
+Chene Street|555|7816,Chene Street,close,19,84,84,45
+West Grand Boulevard|545|7813,West Grand Boulevard,close,2,5,5,0
+West Lafayette Boulevard|546|7811,West Lafayette Boulevard,close,7,92,92,0
+West Chrysler Service Drive|550|7822,West Chrysler Service Drive,close,1,38,38,0
+14th Street|544|7822,14th Street,close,5,38,38,0
+Mount Elliott Street|553|7826,Mount Elliott Street,close,14,153,153,4
+Conant Street|553|7824,Conant Street,close,8,125,125,0
+McDougall Street|553|7821,McDougall Street,close,12,108,108,0
+Green Street|542|7809,Green Street,close,2,124,124,0
+West Warren Avenue|547|7818,West Warren Avenue,close,6,38,38,0
+Chrysler Drive|549|7827,Chrysler Drive,close,4,29,29,2
+Jeffries Service Drive|538|7823,Jeffries Service Drive,close,2,8,8,0
+West Larned Street|552|7813,West Larned Street,close,4,64,64,2
+Edsel Ford Fwy I- 94 Service|542|7816,Edsel Ford Fwy I- 94 Service,close,1,87,87,0
+West Warren Avenue|545|7817,West Warren Avenue,close,12,323,323,0
+Randolph Street|552|7815,Randolph Street,close,4,39,39,0
+John R Street|547|7825,John R Street,close,8,20,20,0
+Grand River Avenue|547|7816,Grand River Avenue,close,4,94,94,0
+Pitt Street West|553|7811,Pitt Street West,close,1,1,1,0
+3rd Street|549|7818,3rd Street,close,6,174,174,4
+Michigan Avenue|543|7814,Michigan Avenue,close,18,258,258,0
+Cass Avenue|550|7815,Cass Avenue,close,6,66,66,0
+Chrysler Drive|551|7818,Chrysler Drive,close,3,34,34,6
+Clifford Street|551|7814,Clifford Street,close,5,108,108,3
+East Davison Service Drive|547|7828,East Davison Service Drive,close,3,227,227,4
+Rosa Parks Boulevard|547|7818,Rosa Parks Boulevard,close,9,61,61,4
+Tecumseh Road East|555|7807,Tecumseh Road East,close,12,17,17,5
+East Forest Avenue|554|7820,East Forest Avenue,close,7,40,40,0
+Rosa Parks Boulevard|544|7825,Rosa Parks Boulevard,close,7,116,116,12
+Joseph Campau Street|551|7825,Joseph Campau Street,close,24,77,77,23
+Harper Avenue|552|7822,Harper Avenue,close,6,277,277,4
+Dexter Avenue|541|7825,Dexter Avenue,close,6,158,158,0
+Broadstreet Avenue|540|7824,Broadstreet Avenue,close,8,16,16,0
+Linwood Avenue|541|7828,Linwood Avenue,close,10,587,587,0
+Chene Street|553|7819,Chene Street,close,14,21,21,0
+Grand River Avenue|545|7818,Grand River Avenue,close,20,311,311,12
+Manchester Parkway|545|7828,Manchester Parkway,close,8,31,31,25
+Tireman Avenue|540|7818,Tireman Avenue,close,8,97,97,0
+Linwood Street|545|7819,Linwood Street,close,18,199,199,10
+Nagel Avenue|549|7827,Nagel Avenue,close,2,52,52,0
+West Warren Avenue|542|7817,West Warren Avenue,close,16,150,150,4
+East Davison Street|552|7831,East Davison Street,close,2,343,343,0
+Keeler Street|541|7828,Keeler Street,close,6,384,384,7
+John R Street|546|7826,John R Street,close,6,8,8,0
+Saint Aubin Street|554|7816,Saint Aubin Street,close,15,121,121,26
+Mount Elliott Street|553|7825,Mount Elliott Street,close,18,189,189,2
+Mound Road|553|7828,Mound Road,close,10,148,148,9
+Dexter Avenue|542|7823,Dexter Avenue,close,8,148,148,0
+East Congress Street|552|7814,East Congress Street,close,4,26,26,0
+14th Street|542|7826,14th Street,close,3,104,104,0
+I- 75 Service Drive|543|7810,I- 75 Service Drive,close,1,12,12,0
+East Yemans Avenue|553|7827,East Yemans Avenue,close,1,4,4,0
+Dougall Avenue|554|7807,Dougall Avenue,close,4,3,3,0
+Jefferson Avenue West|545|7809,Jefferson Avenue West,close,6,94,94,4
+John R Street|549|7819,John R Street,close,1,14,14,0
+Wyandotte Street East|555|7812,Wyandotte Street East,close,4,11,11,0
+Livernois Avenue|539|7820,Livernois Avenue,close,6,268,268,0
+South Junction Street|545|7809,South Junction Street,close,8,29,29,0
+Lynch Road|553|7827,Lynch Road,close,2,14,14,0
+Erie Street|555|7810,Erie Street,close,14,45,45,3
+West Jefferson Service Drive|552|7813,West Jefferson Service Drive,close,4,50,50,0
+Mount Elliott Street|553|7824,Mount Elliott Street,close,12,276,276,0
+Sherwood Street|554|7832,Sherwood Street,close,2,3,3,0
+Dix Avenue|540|7811,Dix Avenue,close,4,157,157,0
+Scotten Street|545|7813,Scotten Street,close,8,76,76,0
+East Warren Avenue|554|7821,East Warren Avenue,close,5,34,34,0
+West Vernor Highway|541|7810,West Vernor Highway,close,8,21,21,5
+Edsel Ford East|555|7824,Edsel Ford East,close,4,14,14,0
+Monroe Street|552|7814,Monroe Street,close,8,34,34,6
+East Davison Service Drive|546|7828,East Davison Service Drive,close,2,61,61,0
+Hamilton Avenue|545|7824,Hamilton Avenue,close,6,94,94,0
+Riverside Drive East|549|7810,Riverside Drive East,close,10,34,34,0
+Campbell Avenue|551|7808,Campbell Avenue,close,8,11,11,0
+Russell Street|550|7821,Russell Street,close,2,61,61,0
+West Vernor Highway|547|7814,West Vernor Highway,close,2,77,77,0
+West Chicago Street|539|7821,West Chicago Street,close,19,119,119,21
+West Davison Avenue|538|7824,West Davison Avenue,close,18,1119,1119,40
+Linwood Avenue|543|7824,Linwood Avenue,close,6,82,82,0
+McDougall Street|554|7820,McDougall Street,close,8,117,117,0
+Fisher Drive West|551|7815,Fisher Drive West,close,6,201,201,10
+East Lafayette Street|554|7815,East Lafayette Street,close,17,191,191,39
+Turner Avenue|538|7821,Turner Avenue,close,1,59,59,3
+Linwood Street|544|7821,Linwood Street,close,8,129,129,0
+Oakman Boulevard|538|7822,Oakman Boulevard,close,2,2,2,0
+Huron Church Road|548|7809,Huron Church Road,close,2,125,125,0
+Harper Avenue|555|7824,Harper Avenue,close,20,72,72,0
+West Fisher Freeway|546|7813,West Fisher Freeway,close,1,151,151,4
+Scotten Street|545|7812,Scotten Street,close,8,4,4,0
+Turner Street|538|7823,Turner Street,close,4,18,18,0
+Oakland Avenue|547|7827,Oakland Avenue,close,14,131,131,23
+Davison Service Road|546|7827,Davison Service Road,close,1,73,73,0
+Sandwich Street|548|7808,Sandwich Street,close,2,33,33,0
+Jeffries Service Drive|541|7820,Jeffries Service Drive,close,7,14,14,0
+East Nevada Street|546|7831,East Nevada Street,close,14,138,138,0
+West Vernor Highway|546|7813,West Vernor Highway,close,4,63,63,0
+Hamilton Avenue|546|7824,Hamilton Avenue,close,8,325,325,0
+John R Street|545|7832,John R Street,close,10,43,43,16
+Fisher Freeway Service Drive|546|7815,Fisher Freeway Service Drive,close,2,143,143,0
+Riverside Drive East|554|7812,Riverside Drive East,close,8,15,15,0
+Manchester Street|546|7828,Manchester Street,close,2,25,25,0
+East Grand Boulevard|553|7822,East Grand Boulevard,close,15,219,219,30
+Fisher Freeway Service Drive|542|7809,Fisher Freeway Service Drive,close,1,493,493,4
+John C Lodge Service Drive|546|7823,John C Lodge Service Drive,close,16,700,700,21
+Buffalo Street|552|7826,Buffalo Street,close,6,59,59,3
+McGraw Street|546|7819,McGraw Street,close,10,7,7,0
+Pontchartrain Boulevard|543|7830,Pontchartrain Boulevard,close,2,31,31,0
+John C Lodge Drive|548|7818,John C Lodge Drive,close,10,753,753,30
+Chicago Boulevard|543|7822,Chicago Boulevard,close,2,23,23,0
+Riverside Drive West|548|7810,Riverside Drive West,close,2,1,1,0
+Turner Avenue|540|7821,Turner Avenue,close,1,19,19,0
+2nd Avenue|548|7820,2nd Avenue,close,14,73,73,8
+East Ferry Avenue|554|7822,East Ferry Avenue,close,4,11,11,0
+Trumbull Street|548|7815,Trumbull Street,close,4,97,97,0
+Livernois Avenue|539|7822,Livernois Avenue,close,20,257,257,40
+East Warren Avenue|551|7820,East Warren Avenue,close,3,281,281,0
+Hamilton Avenue|545|7826,Hamilton Avenue,close,10,58,58,10
+Joy Road|541|7821,Joy Road,close,16,121,121,0
+East Grand River Avenue|552|7815,East Grand River Avenue,close,6,42,42,0
+Renaissance Drive West|553|7813,Renaissance Drive West,close,3,6,6,5
+Bagley Avenue|551|7814,Bagley Avenue,close,6,48,48,0
+Tireman Street|542|7818,Tireman Street,close,16,252,252,5
+East Ferry Avenue|551|7820,East Ferry Avenue,close,8,43,43,1
+East Warren Avenue|551|7819,East Warren Avenue,close,13,499,499,34
+Chrysler Drive|549|7825,Chrysler Drive,close,1,341,341,0
+Linwood Avenue|542|7824,Linwood Avenue,close,16,136,136,2
+2nd Avenue|547|7822,2nd Avenue,close,4,12,12,0
+West Fort Street|544|7810,West Fort Street,close,2,27,27,0
+College Avenue|549|7807,College Avenue,close,2,128,128,0
+East Congress Street|553|7814,East Congress Street,close,5,24,24,0
+East Grand River Avenue|552|7814,East Grand River Avenue,close,2,34,34,0
+Vernor Highway|538|7809,Vernor Highway,close,6,33,33,0
+Chrysler Drive|551|7819,Chrysler Drive,close,13,565,565,26
+Clark Street|546|7811,Clark Street,close,4,428,428,0
+Grand River Avenue|543|7819,Grand River Avenue,close,22,321,321,13
+West Fisher Freeway|545|7810,West Fisher Freeway,close,4,107,107,2
+East McNichols Road|554|7830,East McNichols Road,close,14,152,152,31
+Turner Avenue|538|7822,Turner Avenue,close,6,108,108,6
+Livernois Avenue|544|7810,Livernois Avenue,close,6,188,188,7
+West Warren Avenue|543|7817,West Warren Avenue,close,12,139,139,4
+Dequindre Street|549|7825,Dequindre Street,close,6,115,115,2
+Crawford Avenue|552|7810,Crawford Avenue,close,4,171,171,0
+Martin Luther King Junior Boulevard|547|7816,Martin Luther King Junior Boulevard,close,1,10,10,0
+Riverside Drive East|555|7813,Riverside Drive East,close,2,2,2,0
+Edsel Ford Freeway I- 94 Service|543|7817,Edsel Ford Freeway I- 94 Service,close,5,257,257,0
+East Forest Avenue|550|7818,East Forest Avenue,close,1,22,22,0
+Martin Luther King Junior Boulevard|549|7816,Martin Luther King Junior Boulevard,close,18,92,92,34
+Chicago Boulevard|543|7823,Chicago Boulevard,close,1,8,8,0
+2nd Avenue|547|7823,2nd Avenue,close,6,81,81,0
+Edsel Ford Freeway Service Drive|545|7818,Edsel Ford Freeway Service Drive,close,8,601,601,15
+Chene Street|555|7817,Chene Street,close,4,66,66,9
+Charlevoix Street|554|7818,Charlevoix Street,close,1,5,5,2
+Steve Yzerman Drive|551|7813,Steve Yzerman Drive,close,2,1,1,0
+Sandwich Street|548|7809,Sandwich Street,close,6,6,6,0
+McDougall Street|554|7819,McDougall Street,close,16,113,113,0
+John R Street|550|7819,John R Street,close,8,44,44,3
+Springwells Street|542|7808,Springwells Street,close,2,427,427,0
+I- 96 Service Drive|544|7818,I- 96 Service Drive,close,7,27,27,0
+Michigan Avenue|545|7814,Michigan Avenue,close,18,369,369,2
+East I- 94 Service Drive|555|7824,East I- 94 Service Drive,close,1,21,21,0
+Buchanan Street|544|7815,Buchanan Street,close,2,13,13,0
+Linwood Avenue|544|7822,Linwood Avenue,close,6,125,125,0
+Tireman Avenue|541|7818,Tireman Avenue,close,12,130,130,7
+Livernois Avenue|539|7825,Livernois Avenue,close,16,534,534,24
+Woodward Avenue|548|7823,Woodward Avenue,close,4,25,25,0
+East Jefferson Avenue|554|7814,East Jefferson Avenue,close,4,146,146,0
+Rosa Parks Boulevard|545|7821,Rosa Parks Boulevard,close,10,96,96,29
+East Lafayette Street|555|7816,East Lafayette Street,close,12,90,90,27
+East Davison Service Drive|546|7827,East Davison Service Drive,close,2,69,69,0
+3rd Street|547|7823,3rd Street,close,2,6,6,0
+West Grand Boulevard|543|7819,West Grand Boulevard,close,14,815,815,18
+Woodward Avenue|545|7828,Woodward Avenue,close,20,254,254,34
+Cass Avenue|550|7816,Cass Avenue,close,16,51,51,3
+I- 94 Service Drive|554|7822,I- 94 Service Drive,close,2,386,386,4
+John C Lodge Drive|549|7816,John C Lodge Drive,close,8,79,79,0
+Pitt Street East|553|7812,Pitt Street East,close,1,2,2,0
+3rd Street|545|7826,3rd Street,close,6,17,17,0
+Hyde Park Road|554|7816,Hyde Park Road,close,2,12,12,0
+Cass Avenue|550|7817,Cass Avenue,close,16,46,46,0
+Livernois Avenue|540|7817,Livernois Avenue,close,12,188,188,0
+West Grand Boulevard|545|7820,West Grand Boulevard,close,10,154,154,0
+West Nevada Street|544|7831,West Nevada Street,close,4,13,13,0
+Randolph Street|552|7814,Randolph Street,close,25,866,866,31
+I- 96 Service Drive|547|7814,I- 96 Service Drive,close,2,24,24,0
+Ferry Street|552|7811,Ferry Street,close,2,1,1,0
+Lonyo Street|539|7813,Lonyo Street,close,6,119,119,0
+I- 94 Service Drive|553|7822,I- 94 Service Drive,close,4,116,116,0
+Fort Street West|551|7813,Fort Street West,close,10,34,34,0
+Maybury Grand Street|546|7815,Maybury Grand Street,close,3,267,267,4
+Charles Street|553|7829,Charles Street,close,12,89,89,0
+Dequindre Street|547|7830,Dequindre Street,close,6,44,44,1
+Joy Road|538|7819,Joy Road,close,16,43,43,0
+Caniff Avenue West|548|7826,Caniff Avenue West,close,2,18,18,0
+Merrill Plaisance Street|543|7831,Merrill Plaisance Street,close,4,5,5,3
+East Forest Avenue|552|7819,East Forest Avenue,close,1,19,19,0
+14th Street|543|7825,14th Street,close,8,57,57,3
+3rd Street|549|7816,3rd Street,close,8,43,43,0
+West Grand Boulevard|546|7812,West Grand Boulevard,close,12,15,15,5
+West Davison Avenue|539|7824,West Davison Avenue,close,23,1242,1242,28
+Oakland Street|546|7831,Oakland Street,close,4,8,8,7
+Brush Street|549|7821,Brush Street,close,5,21,21,0
+Adams Avenue East|551|7815,Adams Avenue East,close,1,52,52,0
+West Davison Service Road|544|7827,West Davison Service Road,close,1,33,33,0
+Gratiot Avenue|554|7818,Gratiot Avenue,close,12,461,461,2
+Hamilton Avenue|544|7827,Hamilton Avenue,close,24,343,343,10
+Ottawa Street|555|7809,Ottawa Street,close,2,15,15,0
+Joseph Campau Street|551|7826,Joseph Campau Street,close,10,9,9,4
+Livernois Avenue|539|7830,Livernois Avenue,close,11,424,424,13
+Chrysler Drive|552|7818,Chrysler Drive,close,7,511,511,10
+East Grand Boulevard|551|7822,East Grand Boulevard,close,11,67,67,18
+Mack Avenue|552|7818,Mack Avenue,close,17,256,256,33
+Chrysler Service Drive|550|7822,Chrysler Service Drive,close,2,57,57,0
+John R Street|545|7831,John R Street,close,24,78,78,30
+Dexter Avenue|541|7823,Dexter Avenue,close,20,211,211,4
+Dequindre|552|7820,Dequindre,close,1,14,14,0
+Central Street|541|7810,Central Street,close,12,52,52,4
+I- 94 Service Drive|554|7823,I- 94 Service Drive,close,2,245,245,1
+Maybury Grand Street|546|7816,Maybury Grand Street,close,1,8,8,0
+Buchanan Street|547|7816,Buchanan Street,close,2,26,26,0
+West Davison Street|543|7826,West Davison Street,close,2,828,828,0
+University Avenue West|551|7811,University Avenue West,close,10,71,71,0
+Caniff Street|550|7827,Caniff Street,close,4,120,120,4
+Buchanan Street|544|7816,Buchanan Street,close,4,19,19,0
+Linwood Avenue|543|7823,Linwood Avenue,close,20,173,173,1
+Dominion Boulevard|551|7807,Dominion Boulevard,close,2,27,27,0
+I- 94 Service Drive|555|7823,I- 94 Service Drive,close,1,26,26,0
+Nagel Street|549|7826,Nagel Street,close,3,385,385,5
+Linwood Street|541|7827,Linwood Street,close,2,54,54,0
+14th Street|545|7820,14th Street,close,7,73,73,3
+Woodmere Street|540|7809,Woodmere Street,close,2,4,4,0
+Keeler Street|540|7828,Keeler Street,close,7,22,22,0
+Mount Elliott Street|553|7832,Mount Elliott Street,close,6,10,10,2
+John R Street|547|7826,John R Street,close,6,4,4,0
+Dragoon Street|543|7811,Dragoon Street,close,5,84,84,0
+Lonyo Street|538|7815,Lonyo Street,close,6,15,15,0
+Huron Church Road|550|7806,Huron Church Road,close,2,120,120,0
+Oakland Street|546|7830,Oakland Street,close,2,84,84,0
+Fisher Freeway|542|7809,Fisher Freeway,close,2,514,514,7
+West Vernor Highway|540|7810,West Vernor Highway,close,26,111,111,15
+Dexter Avenue|542|7821,Dexter Avenue,close,12,270,270,0
+East Larned Street|554|7815,East Larned Street,close,14,123,123,31
+Conant Street|553|7825,Conant Street,close,2,72,72,0
+Woodmere Street|540|7807,Woodmere Street,close,4,52,52,0
+East Grand Boulevard|556|7822,East Grand Boulevard,close,2,10,10,0
+West McNichols Road|539|7830,West McNichols Road,close,16,76,76,0
+Riverside Drive East|552|7812,Riverside Drive East,close,2,25,25,0
+Hamilton Avenue|544|7828,Hamilton Avenue,close,8,247,247,5
+Southern Street|538|7812,Southern Street,close,2,2,2,0
+Howard Avenue|555|7810,Howard Avenue,close,6,104,104,0
+Beaubien Street|549|7821,Beaubien Street,close,4,63,63,0
+Bryden Street|538|7822,Bryden Street,close,2,8,8,1
+Industrial Street|538|7809,Industrial Street,close,2,36,36,0
+John R Street|551|7816,John R Street,close,14,17,17,0
+West McNichols Road|544|7830,West McNichols Road,close,10,153,153,1
+14th Street|545|7821,14th Street,close,8,51,51,3
+Bates Street|552|7814,Bates Street,close,7,25,25,0
+McDougall Street|555|7818,McDougall Street,close,4,10,10,0
+Woodward Avenue|548|7821,Woodward Avenue,close,14,88,88,2
+Van Dyke Street|555|7830,Van Dyke Street,close,16,198,198,1
+Dominion Boulevard|552|7807,Dominion Boulevard,close,6,24,24,0
+Junction Street|543|7813,Junction Street,close,6,79,79,1
+Linwood Street|545|7818,Linwood Street,close,10,256,256,1
+Caniff Avenue West|549|7826,Caniff Avenue West,close,3,50,50,0
+East Vernor Highway|555|7817,East Vernor Highway,close,2,33,33,0
+South I- 75 Service Drive|541|7808,South I- 75 Service Drive,close,2,150,150,0
+Conant Street|551|7827,Conant Street,close,16,51,51,4
+Saint Antoine Street|551|7818,Saint Antoine Street,close,12,44,44,32
+Mack Avenue|552|7817,Mack Avenue,close,3,279,279,0
+Linwood Street|544|7820,Linwood Street,close,20,179,179,14
+Woodward Avenue|544|7831,Woodward Avenue,close,12,107,107,29
+Dequindre Street|547|7829,Dequindre Street,close,2,13,13,0
+West Fort Street|542|7809,West Fort Street,close,6,18,18,0
+Henry Street|549|7815,Henry Street,close,2,158,158,0
+Jefferson Avenue West|542|7807,Jefferson Avenue West,close,8,30,30,2
+John C Lodge Drive|549|7817,John C Lodge Drive,close,8,58,58,4
+Linwood Avenue|541|7827,Linwood Avenue,close,2,53,53,0
+West Vernor Highway|545|7812,West Vernor Highway,close,14,54,54,2
+Broadstreet Avenue|539|7824,Broadstreet Avenue,close,4,20,20,0
+John R Street|550|7818,John R Street,close,12,40,40,2
+3rd Street|547|7821,3rd Street,close,9,42,42,10
+John C Lodge Service Drive|545|7823,John C Lodge Service Drive,close,4,342,342,8
+West Warren Avenue|544|7817,West Warren Avenue,close,10,98,98,0
+Crawford Avenue|552|7808,Crawford Avenue,close,4,20,20,0
+Jefferson Avenue West|546|7809,Jefferson Avenue West,close,8,107,107,0
+Riverside Drive East|552|7811,Riverside Drive East,close,6,29,29,7
+Calvert Street|545|7824,Calvert Street,close,6,21,21,0
+East Warren Avenue|555|7821,East Warren Avenue,close,5,29,29,0
+Conant Street|549|7832,Conant Street,close,10,51,51,9
+Temple Street|549|7815,Temple Street,close,9,131,131,16
+Livernois Avenue|539|7818,Livernois Avenue,close,2,207,207,0
+Aylmer Avenue|554|7812,Aylmer Avenue,close,3,4,4,0
+John C Lodge Service Drive|546|7822,John C Lodge Service Drive,close,6,62,62,3
+Bagley Avenue|550|7814,Bagley Avenue,close,6,101,101,0
+Chicago Street|543|7822,Chicago Street,close,5,24,24,2
+Ouellette Avenue|553|7812,Ouellette Avenue,close,2,22,22,0
+Belden Street|540|7828,Belden Street,close,4,40,40,0
+Hamilton Avenue|545|7825,Hamilton Avenue,close,20,151,151,6
+Saint Antoine Street|551|7817,Saint Antoine Street,close,6,35,35,10
+West Davison Street|542|7825,West Davison Street,close,2,649,649,0
+Holbrook Street|551|7826,Holbrook Street,close,4,111,111,2
+Ouellette Avenue|554|7808,Ouellette Avenue,close,4,44,44,0
+Rosa Parks Boulevard|549|7813,Rosa Parks Boulevard,close,21,185,185,46
+West Fort Street|548|7812,West Fort Street,close,8,79,79,0
+Grand River Avenue|548|7816,Grand River Avenue,close,20,199,199,5
+John C Lodge Drive|550|7813,John C Lodge Drive,close,1,21,21,0
+Tecumseh Road West|553|7807,Tecumseh Road West,close,6,78,78,8
+Anthony Wayne Drive / 3rd Street|549|7818,Anthony Wayne Drive / 3rd Street,close,4,34,34,0
+East Davison Service Road|547|7828,East Davison Service Road,close,2,218,218,4
+West Vernor Highway|542|7811,West Vernor Highway,close,10,75,75,0
+Antietam Avenue|553|7815,Antietam Avenue,close,9,28,28,16
+Huron Church Road|549|7809,Huron Church Road,close,4,173,173,0
+Martin Luther King Junior Boulevard|548|7816,Martin Luther King Junior Boulevard,close,24,110,110,40
+John C Lodge Drive|548|7817,John C Lodge Drive,close,1,129,129,0
+Anthony Wayne Drive|548|7818,Anthony Wayne Drive,close,1,4,4,0
+Clark Street|544|7813,Clark Street,close,2,7,7,0
+Dix Street|540|7811,Dix Street,close,6,113,113,2
+Trumbull Street|548|7816,Trumbull Street,close,16,128,128,2
+Central Street|540|7814,Central Street,close,2,278,278,0
+Gratiot Avenue|553|7817,Gratiot Avenue,close,3,832,832,9
+Woodward Avenue|543|7831,Woodward Avenue,close,3,54,54,13
+Linwood Avenue|542|7826,Linwood Avenue,close,8,114,114,0
+West Warren Avenue|539|7817,West Warren Avenue,close,14,173,173,3
+Sherwood Street|554|7831,Sherwood Street,close,12,75,75,10
+Martin Luther King Junior Boulevard|545|7814,Martin Luther King Junior Boulevard,close,1,10,10,0
+Livernois Avenue|542|7814,Livernois Avenue,close,8,441,441,0
+West Chicago Street|543|7822,West Chicago Street,close,5,27,27,2
+West Jefferson Avenue|550|7813,West Jefferson Avenue,close,8,49,49,12
+Glendale Avenue|544|7826,Glendale Avenue,close,10,479,479,16
+Michigan Avenue|550|7814,Michigan Avenue,close,8,69,69,0
+Michigan Avenue|549|7814,Michigan Avenue,close,14,139,139,0
+Swift Street|547|7830,Swift Street,close,4,292,292,7
+Dequindre Street|548|7828,Dequindre Street,close,10,62,62,4
+East Nevada Street|551|7831,East Nevada Street,close,6,103,103,4
+14th Street|543|7824,14th Street,close,2,16,16,0
+East McNichols Road|551|7830,East McNichols Road,close,16,285,285,6
+Chatham Street East|554|7812,Chatham Street East,close,4,61,61,0
+Anthony Wayne Drive|548|7819,Anthony Wayne Drive,close,3,20,20,5
+Washington Boulevard|552|7813,Washington Boulevard,close,4,7,7,0
+East Warren Avenue|552|7820,East Warren Avenue,close,7,253,253,18
+Pelissier Street|553|7810,Pelissier Street,close,2,11,11,0
+Church Street|552|7811,Church Street,close,6,5,5,3
+Grand River Avenue|551|7814,Grand River Avenue,close,8,165,165,0
+University Avenue West|550|7810,University Avenue West,close,14,69,69,0
+Edsel Ford East|549|7820,Edsel Ford East,close,2,142,142,0
+Chatham Street West|553|7811,Chatham Street West,close,3,20,20,4
+Conant Street|550|7830,Conant Street,close,10,113,113,2
+Ouellette Avenue|553|7810,Ouellette Avenue,close,12,16,16,9
+McGraw Street|538|7815,McGraw Street,close,6,40,40,0
+Russell Street|553|7816,Russell Street,close,12,49,49,11
+Brush Street|549|7822,Brush Street,close,7,26,26,0
+Springwells Street|542|7809,Springwells Street,close,8,518,518,0
+14th Street|547|7816,14th Street,close,4,32,32,0
+Oakman Boulevard|538|7823,Oakman Boulevard,close,10,37,37,6
+Huron Church Road|549|7807,Huron Church Road,close,2,214,214,0
+Keeler Street|538|7828,Keeler Street,close,3,6,6,0
+Wyandotte Street West|553|7811,Wyandotte Street West,close,10,698,698,0
+Brush Street|552|7815,Brush Street,close,8,39,39,3
+Wyandotte Street West|553|7810,Wyandotte Street West,close,4,353,353,0
+Ouellette Avenue|555|7807,Ouellette Avenue,close,4,34,34,0
+Woodward Avenue|550|7817,Woodward Avenue,close,14,104,104,0
+Mount Elliott Street|554|7821,Mount Elliott Street,close,4,174,174,0
+Fort Street West|551|7814,Fort Street West,close,2,6,6,0
+Beaubien Street|550|7821,Beaubien Street,close,2,64,64,0
+Russell Street|551|7821,Russell Street,close,8,133,133,9
+Prince Road|547|7807,Prince Road,close,2,6,6,0
+Witherell Street|551|7815,Witherell Street,close,5,127,127,10
+Goyeau Street|554|7810,Goyeau Street,close,2,443,443,0
+West Jefferson Avenue|549|7812,West Jefferson Avenue,close,2,5,5,0
+Chicago Boulevard|546|7824,Chicago Boulevard,close,13,214,214,33
+West McNichols Road|538|7830,West McNichols Road,close,12,11,11,0
+Carpenter Street|550|7828,Carpenter Street,close,22,47,47,7
+Fullerton Street|539|7823,Fullerton Street,close,14,54,54,0
+Howard Avenue|555|7809,Howard Avenue,close,8,31,31,0
+Chrysler Drive|548|7827,Chrysler Drive,close,2,16,16,0
+Chrysler Drive|549|7824,Chrysler Drive,close,4,557,557,8
+Grinnell Avenue|555|7827,Grinnell Avenue,close,2,7,7,0
+Clark Street|544|7814,Clark Street,close,4,16,16,0
+Livernois Avenue|539|7821,Livernois Avenue,close,17,637,637,21
+Mount Elliott Street|553|7830,Mount Elliott Street,close,6,24,24,0
+Calvert Street|546|7825,Calvert Street,close,2,5,5,0
+Chrysler Drive|550|7822,Chrysler Drive,close,1,66,66,0
+Buchanan Street|547|7817,Buchanan Street,close,4,37,37,0
+Saint Antoine Street|551|7819,Saint Antoine Street,close,10,37,37,22
+Oakland Avenue|546|7830,Oakland Avenue,close,6,125,125,0
+Oakwood Boulevard|538|7807,Oakwood Boulevard,close,2,44,44,0
+Lynch Avenue|555|7827,Lynch Avenue,close,2,11,11,0
+Park Street West|552|7811,Park Street West,close,4,69,69,0
+Woodward Avenue|543|7832,Woodward Avenue,close,12,55,55,23
+Chrysler Drive|546|7832,Chrysler Drive,close,11,33,33,15
+East McNichols Road|552|7830,East McNichols Road,close,20,253,253,7
+Mount Elliott Street|556|7819,Mount Elliott Street,close,2,4,4,0
+University Avenue West|551|7810,University Avenue West,close,2,55,55,0
+Gratiot Avenue|553|7816,Gratiot Avenue,close,17,193,193,30
+Scotten Street|544|7814,Scotten Street,close,6,16,16,0
+Dequindre Street|547|7832,Dequindre Street,close,4,6,6,0
+Fisher Drive East|551|7815,Fisher Drive East,close,1,35,35,0
+Swift Street|546|7830,Swift Street,close,2,88,88,2
+I- 96 Service Drive|542|7819,I- 96 Service Drive,close,1,40,40,0
+Grand River Avenue|547|7817,Grand River Avenue,close,10,149,149,0
+Van Dyke Street|555|7832,Van Dyke Street,close,14,42,42,11
+Linwood Avenue|542|7825,Linwood Avenue,close,16,89,89,0
+Antietam Avenue|554|7816,Antietam Avenue,close,5,38,38,9
+Caniff Street|551|7827,Caniff Street,close,12,127,127,5
+Glengarry Avenue|554|7811,Glengarry Avenue,close,7,133,133,1
+Calvert Street|544|7823,Calvert Street,close,4,6,6,0
+Cass Avenue|548|7820,Cass Avenue,close,2,2,2,0
+14th Street|547|7815,14th Street,close,5,63,63,0
+Woodward Avenue|548|7822,Woodward Avenue,close,20,73,73,4
+Goyeau Street|553|7811,Goyeau Street,close,6,703,703,0
+3rd Street|548|7819,3rd Street,close,2,3,3,3
+Livernois Avenue|539|7819,Livernois Avenue,close,14,340,340,0
+Caniff Avenue East|549|7826,Caniff Avenue East,close,2,25,25,0
+Gallagher Street|550|7829,Gallagher Street,close,2,424,424,0
+Green Street|543|7808,Green Street,close,4,109,109,0
+Conant Street|552|7825,Conant Street,close,14,130,130,0
+Rosa Parks Boulevard|544|7823,Rosa Parks Boulevard,close,6,38,38,0
+Victoria Avenue|553|7811,Victoria Avenue,close,2,6,6,0
+Puritan Street|539|7829,Puritan Street,close,18,143,143,0
+McDougall Street|553|7822,McDougall Street,close,5,109,109,6
+West Grand Boulevard|547|7811,West Grand Boulevard,close,6,88,88,7
+Joseph Campau Avenue|549|7831,Joseph Campau Avenue,close,1,3,3,0
+East Warren Avenue|553|7820,East Warren Avenue,close,5,107,107,0
+Fenkell Street|540|7827,Fenkell Street,close,18,125,125,0
+Oakman Boulevard|544|7828,Oakman Boulevard,close,2,30,30,0
+West Jefferson Avenue|550|7812,West Jefferson Avenue,close,2,7,7,0
+East Ferry Avenue|553|7821,East Ferry Avenue,close,12,22,22,0
+Scotten Street|546|7811,Scotten Street,close,4,15,15,0
+Davison Service Road|547|7828,Davison Service Road,close,3,268,268,8
+Davison Freeway|543|7826,Davison Freeway,close,5,979,979,13
+Carpenter Street|549|7827,Carpenter Street,close,9,74,74,6
+Swift Street|546|7831,Swift Street,close,5,96,96,15
+Chene Street|553|7821,Chene Street,close,4,12,12,0
+Williams Street|545|7816,Williams Street,close,2,11,11,0
+Grand River Avenue|551|7815,Grand River Avenue,close,4,241,241,4
+Calvert Street|542|7823,Calvert Street,close,4,1,1,0
+Grand River Avenue|549|7816,Grand River Avenue,close,8,217,217,0
+John R Street|548|7824,John R Street,close,3,12,12,0
+Manchester Parkway|544|7828,Manchester Parkway,close,2,8,8,0
+Clay Street|550|7823,Clay Street,close,4,259,259,0
+3rd Street|546|7825,3rd Street,close,3,17,17,0
+Tecumseh Road West|551|7807,Tecumseh Road West,close,30,209,209,15
+Junction Street|544|7812,Junction Street,close,14,61,61,2
+14th Street|542|7827,14th Street,close,4,91,91,0
+West Fisher Freeway|544|7810,West Fisher Freeway,close,1,30,30,5
+East Davison Street|553|7831,East Davison Street,close,18,348,348,7
+McDougall Street|554|7811,McDougall Street,close,2,3,3,0
+West Grand Boulevard|544|7819,West Grand Boulevard,close,8,139,139,4
+Wyandotte Street East|555|7811,Wyandotte Street East,close,6,79,79,0
+West Fort Street|546|7811,West Fort Street,close,10,81,81,0
+John C Lodge Service Drive|547|7822,John C Lodge Service Drive,close,4,90,90,1
+Chrysler Svc Dr|549|7824,Chrysler Svc Dr,close,2,617,617,1
+University Avenue West|549|7810,University Avenue West,close,22,94,94,7
+East Jefferson Avenue|553|7814,East Jefferson Avenue,close,23,1026,1026,47
+Trumbull Street|549|7814,Trumbull Street,close,16,234,234,0
+Holbrook Street|548|7824,Holbrook Street,close,4,30,30,1
+14th Street|544|7823,14th Street,close,8,79,79,0
+Rosa Parks Boulevard|545|7823,Rosa Parks Boulevard,close,2,28,28,0
+East Davison Street|548|7829,East Davison Street,close,3,49,49,3
+Pontchartrain Boulevard|542|7830,Pontchartrain Boulevard,close,2,20,20,0
+John C Lodge Expressway|540|7828,John C Lodge Expressway,close,8,32,32,4
+Wyandotte Street West|554|7811,Wyandotte Street West,close,6,301,301,0
+Woodward Avenue|546|7826,Woodward Avenue,close,22,76,76,0
+West Vernor Highway|544|7812,West Vernor Highway,close,4,30,30,0
+West Forest Avenue|549|7818,West Forest Avenue,close,9,296,296,5
+College Avenue|549|7808,College Avenue,close,13,392,392,10
+2nd Avenue|546|7826,2nd Avenue,close,4,3,3,0
+Hamilton Avenue|543|7829,Hamilton Avenue,close,26,254,254,5
+West Edsel Ford Service Drive|546|7818,West Edsel Ford Service Drive,close,7,148,148,9
+Saint Antoine Street|553|7814,Saint Antoine Street,close,6,26,26,0
+McGraw Street|545|7818,McGraw Street,close,8,54,54,5
+Merrill Plaisance Street|542|7831,Merrill Plaisance Street,close,2,1,1,0
+Caniff Avenue East|548|7826,Caniff Avenue East,close,2,20,20,0
+Wyandotte Street East|554|7811,Wyandotte Street East,close,4,147,147,0
+East Davison Street|551|7830,East Davison Street,close,16,744,744,1
+East Davison Service Drive|544|7827,East Davison Service Drive,close,1,17,17,0
+Clark Street|545|7811,Clark Street,close,4,92,92,0
+Brush Street|550|7819,Brush Street,close,4,24,24,0
+Chicago Boulevard|546|7823,Chicago Boulevard,close,1,31,31,3
+Tireman Avenue|538|7818,Tireman Avenue,close,14,43,43,0
+University Avenue West|552|7811,University Avenue West,close,12,102,102,0
+Devereaux Avenue|542|7816,Devereaux Avenue,close,1,96,96,1
+West Palmer Avenue|549|7819,West Palmer Avenue,close,4,35,35,11
+Madison Street|552|7815,Madison Street,close,18,210,210,43
+Mount Elliott Street|553|7823,Mount Elliott Street,close,2,256,256,0
+Pallister Street|547|7821,Pallister Street,close,4,56,56,1
+Holbrook Street|548|7823,Holbrook Street,close,8,35,35,6
+West Fort Street|541|7808,West Fort Street,close,10,401,401,1
+Gratiot Avenue|556|7821,Gratiot Avenue,close,2,60,60,0
+Wyandotte Street West|550|7809,Wyandotte Street West,close,16,262,262,4
+Holbrook Street|551|7825,Holbrook Street,close,6,168,168,3
+Dexter Avenue|542|7822,Dexter Avenue,close,16,198,198,0
+Rosa Parks Boulevard|548|7816,Rosa Parks Boulevard,close,5,29,29,0
+Monroe Street|552|7815,Monroe Street,close,1,2,2,0
+Trumbull Street|548|7817,Trumbull Street,close,12,186,186,0
+Fenkell Street|542|7827,Fenkell Street,close,10,51,51,28
+Joseph Campau Street|550|7826,Joseph Campau Street,close,6,6,6,0
+Fenkell Street|539|7827,Fenkell Street,close,14,173,173,21
+Caniff Street|549|7826,Caniff Street,close,12,447,447,1
+Howard Avenue|554|7811,Howard Avenue,close,6,171,171,5
+Mount Elliott Street|553|7827,Mount Elliott Street,close,10,124,124,5
+Joseph Campau Street|550|7828,Joseph Campau Street,close,12,66,66,1
+Woodward Avenue|552|7814,Woodward Avenue,close,19,69,69,26
+Glengarry Avenue|554|7812,Glengarry Avenue,close,2,11,11,0
+Buffalo Street|552|7829,Buffalo Street,close,6,40,40,0
+Junction Street|544|7813,Junction Street,close,4,68,68,0
+Fort Street West|539|7807,Fort Street West,close,6,137,137,1
+West Jefferson Avenue|552|7813,West Jefferson Avenue,close,1,378,378,0
+Huron Church Road|548|7810,Huron Church Road,close,2,33,33,0
+McGraw Street|542|7817,McGraw Street,close,8,29,29,1
+Russell Street|552|7817,Russell Street,close,6,15,15,0
+East Edsel Ford Freeway|550|7820,East Edsel Ford Freeway,close,4,43,43,1
+Wyandotte Street West|552|7810,Wyandotte Street West,close,14,420,420,11
+West Fisher Freeway|547|7812,West Fisher Freeway,close,8,110,110,9
+East Grand Boulevard|550|7822,East Grand Boulevard,close,18,120,120,19
+Cass Avenue|548|7821,Cass Avenue,close,8,2,2,0
+Holden Street|547|7820,Holden Street,close,8,21,21,9
+Erie Street|554|7810,Erie Street,close,14,161,161,0
+Lynch Road|554|7827,Lynch Road,close,2,8,8,0
+Maybury Grand Street|545|7817,Maybury Grand Street,close,7,217,217,6
+East Edsel Ford Freeway|549|7820,East Edsel Ford Freeway,close,1,82,82,0
+Manchester Street|546|7829,Manchester Street,close,2,24,24,0
+Rosa Parks Boulevard|545|7822,Rosa Parks Boulevard,close,12,87,87,0
+Woodward Avenue|546|7825,Woodward Avenue,close,8,46,46,0
+Woodward Avenue|544|7829,Woodward Avenue,close,8,189,189,0
+Chrysler Drive|552|7815,Chrysler Drive,close,1,1,1,0
+Woodward Avenue|550|7818,Woodward Avenue,close,12,99,99,0
+Charles Street|551|7829,Charles Street,close,4,142,142,0
+Jeffries|546|7815,Jeffries,close,1,13,13,0
+Glendale Avenue|545|7826,Glendale Avenue,close,6,41,41,0
+Brush Street|549|7820,Brush Street,close,1,41,41,0
+Carpenter Street|549|7828,Carpenter Street,close,6,9,9,0
+East Nevada Street|545|7831,East Nevada Street,close,6,71,71,3
+Madison Street|551|7815,Madison Street,close,2,80,80,0
+John C Lodge Expressway|539|7828,John C Lodge Expressway,close,7,400,400,6
+West Grand Boulevard|546|7820,West Grand Boulevard,close,20,338,338,24
+Central Street|542|7809,Central Street,close,4,30,30,0
+McGraw Street|541|7816,McGraw Street,close,6,75,75,0
+Crawford Avenue|553|7808,Crawford Avenue,close,4,26,26,0
+West Forest Avenue|548|7818,West Forest Avenue,close,1,210,210,0
+Rosa Parks Boulevard|549|7812,Rosa Parks Boulevard,close,8,108,108,3
+Broadway Street|552|7814,Broadway Street,close,2,42,42,0
+Holbrook Street|550|7825,Holbrook Street,close,8,183,183,0
+Livernois Avenue|539|7831,Livernois Avenue,close,12,262,262,23
+Mack Avenue|553|7818,Mack Avenue,close,10,129,129,12
+Chrysler Drive|549|7826,Chrysler Drive,close,1,313,313,0
+McGraw Street|543|7817,McGraw Street,close,22,93,93,5
+Chicago Street|542|7822,Chicago Street,close,1,4,4,0
+Wyandotte Street West|549|7809,Wyandotte Street West,close,12,634,634,0
+Linwood Street|545|7820,Linwood Street,close,2,159,159,0
+Fisher Drive West|550|7815,Fisher Drive West,close,9,550,550,6
+East Davison Service Drive|548|7828,East Davison Service Drive,close,1,15,15,0
+Woodward Avenue|547|7825,Woodward Avenue,close,8,30,30,2
+Livernois Avenue|539|7823,Livernois Avenue,close,13,189,189,32
+Oakman Boulevard|543|7827,Oakman Boulevard,close,12,108,108,32
+East Davison Street|550|7830,East Davison Street,close,4,763,763,0
+14th Street|546|7819,14th Street,close,5,60,60,7
+I- 96 Service Drive|540|7821,I- 96 Service Drive,close,1,5,5,0
+Robert Bradby Drive|555|7816,Robert Bradby Drive,close,3,9,9,0
+Fort Street West|550|7813,Fort Street West,close,12,76,76,2
+Oakman Boulevard|539|7825,Oakman Boulevard,close,14,46,46,0
+Wyandotte Street West|548|7808,Wyandotte Street West,close,4,173,173,0
+East Warren Avenue|550|7819,East Warren Avenue,close,22,216,216,36
+West McNichols Road|543|7830,West McNichols Road,close,8,42,42,0
+Adams Avenue West|551|7815,Adams Avenue West,close,7,113,113,0
+University Avenue East|553|7811,University Avenue East,close,8,117,117,2
+Grand River Avenue|540|7820,Grand River Avenue,close,6,225,225,0
+Fisher Freeway Service|548|7814,Fisher Freeway Service,close,1,27,27,0
+Chrysler Drive|546|7830,Chrysler Drive,close,3,286,286,2
+Anthony Wayne Drive|549|7818,Anthony Wayne Drive,close,7,40,40,4
+Antietam Avenue|554|7817,Antietam Avenue,close,10,80,80,36
+Oakman Boulevard|542|7827,Oakman Boulevard,close,16,134,134,50
+Woodward Avenue|549|7820,Woodward Avenue,close,16,137,137,5
+Chene Street|554|7819,Chene Street,close,2,13,13,0
+West Fort Street|550|7813,West Fort Street,close,4,45,45,0
+Chrysler Drive|553|7814,Chrysler Drive,close,10,334,334,3
+Dexter Avenue|540|7826,Dexter Avenue,close,12,72,72,0
+Frontenac Street|555|7824,Frontenac Street,close,6,18,18,3
+Gratiot Avenue|554|7819,Gratiot Avenue,close,4,218,218,0
+I- 75 Service Drive|549|7815,I- 75 Service Drive,close,1,65,65,0
+6th Street|550|7814,6th Street,close,6,13,13,0
+Clay Street|549|7822,Clay Street,close,4,189,189,0
+woodward_slow,Woodward Avenue,slow,16,138,122,0
+woodward_close,Woodward Avenue,close,16,138,138,5

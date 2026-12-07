@@ -1,0 +1,5 @@
+exposure_quartile,median_income,pct_black,pct_white,pct_hispanic,pct_no_vehicle,block_groups
+Q1 lowest,43988.0,80.4,7.2,0.8,18.0,67
+Q2,37036.0,67.5,7.1,2.0,24.1,66
+Q3,41300.0,67.0,8.7,1.8,22.5,66
+Q4 highest,38882.0,69.6,11.3,0.7,16.6,67
